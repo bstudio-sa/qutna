@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>قطنة، الهوية البصرية</title>
+<meta name="description" content="معرض تفاعلي لهوية قطنة: الاسم والشعار والخطوط والألوان والأيقونات والنمط والتغليف.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="قطنة، الهوية البصرية">
+<meta property="og:description" content="معرض تفاعلي لهوية قطنة: الاسم والشعار والخطوط والألوان والأيقونات والنمط والتغليف.">
+<meta property="og:url" content="https://bstudio-sa.github.io/qutna/showcase/">
+<meta property="og:image" content="https://bstudio-sa.github.io/qutna/showcase/art/pack.webp">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap">
+<style>
+/* ألوان الهوية كما في ملف قطنة */
+:root{
+  color-scheme:light;
+  --ivory:#F5EEE5; --berry:#783B50; --rose:#D9A6A8; --butter:#F0CE83; --mist:#A9BBC0;
+  --wall:#ECD3CE;            /* وردي قطني مخفف بالعاجي */
+  --deep:#5E2A3D;            /* توتي أغمق للنصوص الصغيرة */
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --maxH:46vh; --maxW:54vw;  /* أكبر مساحة للتصميم المفتوح */
+  --cy:43%;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;overflow:hidden;background:var(--wall);color:var(--deep);font:400 16px/1.6 "Readex Pro",Tahoma,sans-serif;user-select:none;-webkit-user-select:none;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--berry);outline-offset:4px;border-radius:4px}
+svg.i{display:block;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mask{display:grid;overflow:hidden}
+.mask>span{grid-area:1/1;display:block}
+
+/* الخلفية: كلمات نقطية + ألياف قطن */
+.word{position:fixed;z-index:1;font-weight:700;font-size:min(20vh,10.5vw);line-height:1.5;white-space:nowrap;color:transparent;
+  background:radial-gradient(circle at 50% 50%,rgba(120,59,80,.42) 0 34%,transparent 40%) 0 0/4px 4px,linear-gradient(rgba(217,166,168,.42),rgba(217,166,168,.42));
+  -webkit-background-clip:text;background-clip:text;pointer-events:none}
+.word.a{right:2.6vw;top:8vh}
+.word.b{left:2.6vw;top:50vh}
+#fluff{position:fixed;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+
+.bar{position:fixed;inset:0 0 auto;height:76px;padding:0 36px;display:flex;align-items:center;justify-content:space-between;z-index:20;font-size:14px;font-weight:500}
+.bar div{display:flex;align-items:center;gap:16px}
+.bar i{width:40px;height:1px;background:currentColor}
+.bar b{font-weight:600;font-size:17px}
+
+/* الرف */
+.floor{position:fixed;z-index:3;left:50%;transform:translateX(-50%);pointer-events:none;
+  background:radial-gradient(50% 50% at 50% 40%,rgba(94,42,61,.34),rgba(94,42,61,.11) 55%,transparent 72%)}
+.shelf{position:fixed;left:0;right:0;z-index:10;perspective:1400px;perspective-origin:50% 50%;direction:ltr;touch-action:pan-y;cursor:grab}
+.shelf.drag{cursor:grabbing}
+.stage,.t,.fold{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}
+.stage{left:50%;top:50%}
+.t{will-change:transform}
+.sw,.sw img{position:absolute;display:block;-webkit-user-drag:none}
+.sw img{inset:0;width:100%;height:100%}
+.sw img+img{opacity:0}
+.card{position:absolute;background:var(--ivory);box-shadow:0 34px 60px -26px rgba(74,30,48,.6),0 2px 10px rgba(74,30,48,.14);cursor:pointer}
+.card img{display:block;width:100%;height:100%;-webkit-user-drag:none}
+.ring{position:fixed;z-index:12;width:46px;height:46px;margin:-23px;border-radius:50%;background:var(--berry);color:var(--ivory);display:grid;place-items:center;pointer-events:none}
+
+/* العنوان */
+.cap{position:fixed;left:50%;transform:translateX(-50%);z-index:12;display:grid;justify-items:center;gap:2px;text-align:center;pointer-events:none}
+.cap .mask{width:min(64vw,640px)}
+.cap h1{margin:0;font-weight:500;font-size:clamp(26px,3.3vw,46px);line-height:1.75;color:var(--berry)}
+.cap p{margin:0;font-size:14px;line-height:1.6}
+.cap hr{width:18px;height:2px;border:0;margin:6px 0 4px;background:var(--berry)}
+.arr{position:fixed;z-index:14;width:48px;height:48px;margin:-24px;display:grid;place-items:center;color:var(--berry)}
+.arr svg{transition:transform .45s var(--ease)}
+.arr.next:hover svg{transform:translateX(-6px)}.arr.prev:hover svg{transform:translateX(6px)}
+
+/* مسطرة أقسام الهوية */
+.line{position:fixed;z-index:12;left:36px;right:36px;bottom:44px;height:52px;cursor:pointer;color:var(--berry)}
+.line::before{content:"";position:absolute;inset:14px 0 auto;height:1px;background:currentColor;opacity:.75}
+.line u{position:absolute;top:14px;width:1px;height:7px;background:currentColor;opacity:.4}
+.line u.m{height:14px;opacity:.8}
+.line span{position:absolute;top:29px;font-size:13px;line-height:20px;font-weight:500;color:var(--deep);white-space:nowrap;transform:translateX(50%)}
+.line span:first-of-type{transform:none}
+.line em{position:absolute;top:9px;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;background:var(--berry)}
+.foot{position:fixed;z-index:12;inset:auto 36px 16px;display:flex;justify-content:space-between;font-size:13px;line-height:20px;pointer-events:none}
+
+/* صفحة التفاصيل */
+.sheet{position:fixed;inset:0;z-index:60;background:var(--ivory);visibility:hidden;overflow:auto;
+  display:grid;grid-template-columns:minmax(0,34fr) minmax(0,66fr);gap:4vw;padding:92px 5vw 48px;align-items:center}
+.sheet.on{visibility:visible}
+.txt{display:grid;gap:16px;justify-items:start}
+.txt h2{margin:0;font-weight:500;font-size:clamp(32px,3.9vw,60px);line-height:1.6;color:var(--berry)}
+.txt p{margin:0;max-width:44ch}
+.txt .kick{font-size:14px;font-weight:500}
+.txt .body{font-weight:300;font-size:17px;line-height:1.9}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{display:flex;align-items:center;gap:9px;height:44px;padding:0 8px 0 14px;border:1px solid var(--rose);border-radius:22px;font-size:14px;direction:ltr;min-width:122px}
+.chips i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(120,59,80,.25)}
+.act{display:flex;align-items:center;gap:10px;padding:4px 0}
+.cta{height:48px;padding:0 22px;border-radius:24px;background:var(--berry);color:var(--ivory);font-weight:500;font-size:15px;transition:background .3s}
+.cta:hover{background:var(--deep)}
+.rnd{width:48px;height:48px;border:1px solid var(--berry);border-radius:50%;display:grid;place-items:center;color:var(--berry)}
+.close{position:fixed;top:20px;left:36px;z-index:3;height:44px;padding:0 18px;border:1px solid var(--berry);border-radius:22px;font-size:14px;font-weight:500;background:var(--ivory);color:var(--deep)}
+.brand{position:absolute;top:0;right:36px;height:76px;display:flex;align-items:center;gap:16px;font-size:14px;font-weight:500}
+.brand i{width:40px;height:1px;background:currentColor}.brand b{font-size:17px;font-weight:600}
+#art{display:block;margin:auto;max-width:100%;max-height:calc(100vh - 150px);overflow:visible;cursor:zoom-in}
+#edge{fill:none;stroke:var(--rose);stroke-opacity:.55}
+
+.zoom{position:fixed;inset:0;z-index:80;background:var(--ivory);overflow:auto;visibility:hidden;clip-path:inset(50% 0);display:grid}
+.zoom.on{visibility:visible}
+.zoom img{display:block;margin:auto;cursor:zoom-in}
+.zoom.big img{cursor:zoom-out}
+
+/* الافتتاحية: الشعار المعتمد على العاجي */
+.intro{position:fixed;inset:0;z-index:90;background:var(--ivory);display:grid;place-items:center}
+.intro img{width:min(92vw,1100px);height:auto}
+
+/* المؤشر */
+.cur:not(.live){visibility:hidden}
+.cur{position:fixed;left:0;top:0;z-index:100;width:0;height:0;pointer-events:none;display:none}
+.cur s,.cur q,.cur b{position:absolute;border-radius:50%;text-decoration:none}
+.cur s{width:46px;height:46px;margin:-23px;border:1.5px solid var(--berry);transition:transform .5s var(--ease),background-color .4s}
+.cur q{width:6px;height:6px;margin:-3px;background:var(--berry);transition:transform .4s var(--ease);quotes:none}
+.cur b{width:80px;height:40px;margin:-20px -40px;display:grid;place-items:center;font-size:15px;font-weight:500;color:var(--ivory);transform:scale(0);transition:transform .45s var(--ease)}
+.cur.open s{transform:scale(1.75);background:var(--berry)}.cur.open q{transform:scale(0)}.cur.open b{transform:none}
+.cur.spine s{transform:scale(.72)}
+.cur.btn s{transform:scale(.55)}.cur.btn q{transform:scale(0)}
+@media(pointer:fine){body.js,body.js *{cursor:none!important}.cur{display:block}}
+
+@media(max-width:1000px){
+  :root{--maxW:62vw;--maxH:40vh}
+  .line .min{display:none}
+  .word{font-size:min(24vw,9.5vh)}.word.a{top:62px}.word.b{top:auto;bottom:128px}
+  .sheet{grid-template-columns:minmax(0,1fr);align-content:start;gap:24px;padding:84px 24px 40px}
+  .sheet .pic{order:-1}
+  #art{max-height:48vh}
+}
+@media(max-width:767px){
+  :root{--maxW:76vw;--maxH:38vh;--cy:40%}
+  .bar{height:60px;padding:0 16px}.bar i{width:22px}
+  
+  .cap .mask{width:88vw}
+  .arr{top:auto!important;bottom:104px;margin:0}.arr.prev{right:12px;left:auto!important}.arr.next{left:12px!important}
+  .line{left:16px;right:16px}.foot{inset:auto 16px 12px}.foot span:last-child{display:none}
+  .sheet{padding:76px 16px 32px}.brand{right:16px;height:60px}.close{top:8px;left:16px}
+}
+@media(max-height:560px){.cap p,.cap hr,.foot{display:none}.line{bottom:4px}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div><b>قطنة</b><i></i><span>الهوية البصرية</span></div>
+  <div dir="ltr" lang="en"><span>Qutna</span></div>
+</header>
+<div class="word a" aria-hidden="true">قطن</div>
+<div class="word b" aria-hidden="true">ناعم</div>
+<canvas id="fluff" aria-hidden="true"></canvas>
+<div class="floor"></div>
+
+<main>
+  <section class="shelf" aria-label="تصاميم هوية قطنة"><div class="stage"></div></section>
+  <div class="ring" aria-hidden="true"><svg class="i" width="18" height="18" viewBox="0 0 18 18"><path d="M11 2h5v5M16 2l-6 6M7 16H2v-5M2 16l6-6"/></svg></div>
+  <div class="cap" aria-live="polite">
+    <h1 class="mask" id="c1"></h1>
+    <p class="mask" id="c2" dir="ltr" lang="en"></p>
+    <hr>
+    <p class="mask" id="c3"></p>
+  </div>
+  <button class="arr prev" id="prev" aria-label="التصميم السابق"><svg class="i" width="30" height="14" viewBox="0 0 30 14"><path d="M23 1l6 6-6 6M29 7H1"/></svg></button>
+  <button class="arr next" id="next" aria-label="التصميم التالي"><svg class="i" width="30" height="14" viewBox="0 0 30 14"><path d="M7 1L1 7l6 6M1 7h28"/></svg></button>
+  <div class="line" id="line" aria-label="أقسام الهوية"></div>
+  <footer class="foot"><span>قطنة · Qutna</span><span>اسحب للتنقل، واضغط على التصميم لفتحه</span></footer>
+</main>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="d2">
+  <div class="brand"><b>قطنة</b><i></i><span>الهوية البصرية</span></div>
+  <button class="close" id="close">إغلاق</button>
+  <div class="txt">
+    <p class="mask kick" id="d1"></p>
+    <h2 class="mask" id="d2"></h2>
+    <p class="mask kick" id="d3" dir="ltr" lang="en"></p>
+    <p class="mask body" id="d4"></p>
+    <div class="chips" id="chips"></div>
+    <div class="act">
+      <button class="cta" id="full">عرض بالحجم الكامل</button>
+      <button class="rnd" id="dprev" aria-label="التصميم السابق"><svg class="i" width="20" height="14" viewBox="0 0 20 14"><path d="M13 1l6 6-6 6M19 7H1"/></svg></button>
+      <button class="rnd" id="dnext" aria-label="التصميم التالي"><svg class="i" width="20" height="14" viewBox="0 0 20 14"><path d="M7 1L1 7l6 6M1 7h18"/></svg></button>
+    </div>
+  </div>
+  <div class="pic">
+    <svg id="art" role="img">
+      <defs>
+        <filter id="wool" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="70" xChannelSelector="R" yChannelSelector="G"/></filter>
+        <mask id="bloom" maskUnits="userSpaceOnUse"><g id="lobes" fill="#fff" filter="url(#wool)"></g></mask>
+      </defs>
+      <image id="pic" x="0" y="0"/><rect id="edge" x="0" y="0"/>
+    </svg>
+  </div>
+</div>
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="التصميم بالحجم الكامل"><img id="zimg" alt=""><button class="close" id="zclose">إغلاق</button></div>
+<div class="intro" id="intro" aria-hidden="true"><img src="art/logo.svg" width="1920" height="1080" alt=""></div>
+<div class="cur" aria-hidden="true"><s></s><q></q><b>افتح</b></div>
+
+<script>
+{
+/* ───── التصاميم: كل ملف معروض كاملًا بنسبته الأصلية ─────
+   id, امتداد ملف العرض الكامل, العرض, الارتفاع, القسم, العنوان, الإنجليزي, سطر قصير, الوصف */
+const W=[
+ ['name','svg',1920,1080,'الاسم','اسم العلامة','Brand name','قُطنة · Qutna','«قُطنة» هي القطعة الصغيرة من القطن، وهي بالضبط ما يحمله طرف عود القطن. اسم قصير ومألوف في كل بيت عربي، يُنطق بسهولة ويُحفظ من أول مرة.'],
+ ['logo','svg',1920,1080,'الشعار','الشعار المعتمد','Primary logo','زهرة القطن داخل التاء المربوطة','كُتب الاسم بحروف عربية ناعمة الانحناءات، ودُمجت زهرة القطن داخل التاء المربوطة لتصبح جزءًا من الكلمة نفسها.'],
+ ['build','svg',1920,1080,'الشعار','المساحة الآمنة','Clear space','الحد الأدنى ٢٥ مم للطباعة و١٢٠ بكسل للشاشة','تُترك حول الشعار مسافة لا تقل عن ارتفاع نقطة الشعار، ولا يدخلها نص أو صورة. النقاط المعيّنة الخمس توازن التكوين وتمنحه إيقاعًا ودودًا.'],
+ ['on-berry','svg',676.9,359.2,'النسخ','على التوتي الداكن','On Deep Berry','نسخ الشعار اللونية','نسخة الشعار الفاتحة على لون الهوية الرئيسي.'],
+ ['on-yellow','svg',676.9,359.2,'النسخ','على الأصفر الزبدي','On Butter Yellow','نسخ الشعار اللونية','نسخة الشعار التوتية على لون الإبراز.'],
+ ['on-black','svg',676.9,359.1,'النسخ','أبيض على أسود','White on black','نسخ الشعار اللونية','نسخة الشعار بلون واحد على خلفية سوداء.'],
+ ['on-white','svg',679,361.2,'النسخ','أسود على أبيض','Black on white','نسخ الشعار اللونية','نسخة الشعار بلون واحد على خلفية بيضاء.'],
+ ['fonts','svg',1920,1080,'الخطوط','نعومة تبدأ من التفاصيل','Readex Pro','أربعة أوزان من Light إلى SemiBold','خط Readex Pro لكل نصوص الهوية: Medium للعناوين، وRegular للعناوين الفرعية، وLight للنصوص، وSemiBold للتفاصيل والإبراز.'],
+ ['colors','svg',1920,1080,'الألوان','لوحة الألوان','Colour palette','خمسة ألوان هادئة','عاجي دافئ ٥٥٪، توتي داكن ٢٠٪، وردي قطني ١٥٪، أزرق ضبابي ٧٪، أصفر زبدي ٣٪. اضغط على أي لون لنسخ رقمه.'],
+ ['icons','svg',1920,1080,'الأيقونات','الأيقونات','Icon set','ست أيقونات خطية','أيقونات خطية بسماكة موحّدة، بأطراف وزوايا دائرية، وبلون Deep Berry.'],
+ ['pattern-light','svg',825.375,702,'النمط','النمط الفاتح','Pattern Light','على Warm Ivory','النمط البصري للهوية من زهور القطن وأغصانها على العاجي الدافئ.'],
+ ['pattern-dark','svg',823.4,700,'النمط','النمط الداكن','Pattern Dark','على Deep Berry','النمط البصري نفسه على التوتي الداكن.'],
+ ['flowerbox','webp',1536,1024,'التغليف','علبة زهرة القطن','Cotton Swabs','أعواد قطنية','علبة بشكل زهرة، مغلقة ومفتوحة، والنمط البصري يلتف حولها ويبطّن غطاءها.'],
+ ['pack','webp',1672,941,'التغليف','علبة الدرج والعلبة الأسطوانية','Cotton Swabs','أعواد الأذن · قطن طبيعي، لطيفة على البشرة','عبوتا أعواد الأذن معًا: علبة بدرج منزلق، وعلبة أسطوانية بغطاء توتي.']
+].map(([id,ext,w,h,sec,title,en,sub,body])=>({id,src:`art/${id}.${ext}`,thumb:`art/${id}.webp`,w,h,sec,title,en,sub,body}));
+const INK=['berry','yellow','rose','blue'];                 // ألوان الأعواد
+const HEX=['#F5EEE5','#D9A6A8','#783B50','#F0CE83','#A9BBC0'];
+const N=W.length,COPIES=3,M=N*COPIES,P=1400,START=N-1;
+const $=i=>document.getElementById(i),q=s=>document.querySelector(s);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const mod=(a,n)=>((a%n)+n)%n,smooth=t=>t*t*(3-2*t),clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+document.body.classList.add('js');
+
+/* ───── بناء الرف ───── */
+const shelf=q('.shelf'),stage=q('.stage');
+const T=[];
+for(let v=0;v<M;v++){
+  const w=W[v%N],el=document.createElement('div');el.className='t';
+  el.innerHTML=`<div class="sw"><img src="art/swab-${INK[v%4]}.webp" alt="" draggable="false"><img src="art/swab-shade.webp" alt="" draggable="false"></div><div class="fold"><div class="card"><img src="${w.thumb}" alt="${w.title}" draggable="false"></div></div>`;
+  stage.append(el);
+  const [sw,fold]=el.children;
+  T.push({el,sw,dark:sw.lastChild,fold,card:fold.firstChild,lift:0,shown:null});
+  el.dataset.v=v;
+}
+
+/* ───── القياسات ───── */
+let vw,vh,cy,Hs,ws,gap,U,XS=[],maxH;
+const probe=document.createElement('div');probe.style.cssText='position:fixed;visibility:hidden;width:var(--maxW);height:var(--maxH);top:var(--cy)';document.body.append(probe);
+function measure(){
+  vw=innerWidth;vh=innerHeight;
+  const r=probe.getBoundingClientRect();maxH=r.height;cy=r.top;
+  let tall=0;
+  for(const w of W){const a=w.w/w.h;w.ch=Math.min(maxH,r.width/a);w.cw=w.ch*a;tall=Math.max(tall,w.ch)}
+  maxH=tall;
+  const wide=Math.min(maxH,r.width*.5625);
+  Hs=Math.min(vh*.5,wide*(vw>1000?1.06:1.4));
+  ws=Hs*168/1280*.92;gap=Hs*.018;
+  U=Math.max(Hs*1.3,vw*.56);
+  XS=[0];for(let u=2,x=0;u<=U*3;u+=2){x+=2/(1+(u/U)**1.6);XS.push(x)}
+  const block=Math.max(maxH,Hs);
+  Object.assign(shelf.style,{top:cy-block/2-50+'px',height:block+100+'px'});
+  Object.assign(q('.floor').style,{top:cy+Hs*.42+'px',width:Math.min(vw*.98,U*3)+'px',height:Hs*.26+'px'});
+  const top=cy+maxH/2+vh*.028;q('.cap').style.top=top+'px';
+  const mid=top+Math.min(46,Math.max(26,vw*.033))*.75,off=Math.min(vw*.32,380);
+  for(const [id,s] of [['prev',1],['next',-1]]){$(id).style.top=mid+'px';$(id).style.left=vw/2+s*off+'px'}
+  T.forEach((t,v)=>{const w=W[v%N];
+    Object.assign(t.sw.style,{width:Hs*168/1280+'px',height:Hs+'px',left:-Hs*84/1280+'px',top:-Hs/2+'px'});
+    Object.assign(t.card.style,{width:w.cw+'px',height:w.ch+'px',left:-w.cw/2+'px',top:-w.ch/2+'px'})});
+  sizeFluff();
+}
+
+/* ───── هندسة القوس ───── */
+const B=r=>Math.abs(r)<1?(r+Math.sin(Math.PI*r)/Math.PI)/2:Math.sign(r)*.5;
+const rel=(v,s)=>mod(v-s+M/2,M)-M/2;
+const scl=u=>1/(1+(Math.abs(u)/U)**1.6);
+const xsc=u=>Math.sign(u)*(XS[Math.min(XS.length-1,Math.round(Math.abs(u)/2))]||0);
+let s=START+N-(calm?0:3),target=START+N,dragging=false,hover=-1,mx=innerWidth/2,my=innerHeight/2,tx=0,ty=0,active=-1,dot=START,open=false,busy=false;
+
+function place(dt){
+  const i0=Math.floor(s),f=s-i0,D=W[mod(i0,N)].cw*(1-f)+W[mod(i0+1,N)].cw*f; // عرض الفتحة ينتقل بين مقاسي التصميمين
+  T.forEach((t,v)=>{
+    const r=rel(v,s),o=smooth(Math.max(0,1-Math.abs(r)));
+    const u=r*(ws+gap)+(D-ws+3*gap)*B(r),show=Math.abs(u)<U*1.95&&Math.abs(xsc(u))<vw/2+ws*2;
+    if(show!==t.shown){t.el.style.display=show?'':'none';t.shown=show}
+    if(!show)return;
+    const want=v===hover&&Math.abs(r)>.5&&!dragging?1:0;
+    t.lift+=(want-t.lift)*(calm?1:1-Math.exp(-12*dt));
+    const sc=scl(u),k=1/sc,z=P*(1-k)+o*Hs*.08;
+    const x=-xsc(u)*k,y=(Hs*.21*(1-sc)+o*Hs*.01-t.lift*Hs*.06)*k;     // الترتيب من اليمين إلى اليسار
+    t.el.style.transform=`translate3d(${x}px,${y}px,${z}px)`;
+    const h=W[v%N].ch*.86/Hs;
+    t.sw.style.transform=`translateZ(${-o*24}px) rotateZ(${clamp(-u/U,-1,1)*3*(1-o)}deg) scale(${1-o*.35},${1+(Math.min(1,h)-1)*o})`;
+    t.dark.style.opacity=Math.min(.2,(1-sc)*.2);
+    const vis=o>.015;t.fold.style.display=vis?'':'none';
+    if(vis){
+      const side=x>=0?-1:1;
+      t.fold.style.transform=`translateZ(8px) rotateX(${tx*o}deg) rotateY(${side*(1-o)*82+ty*o}deg) scale(${.12+.88*o},${.8+.2*o})`;
+    }
+  });
+}
+
+/* ───── تبديل النص بقناع منزلق ───── */
+const E='cubic-bezier(.2,.8,.2,1)';
+function slide(box,text,dir){
+  const old=[...box.children],n=document.createElement('span');n.textContent=text;box.append(n);
+  if(calm||!dir){old.forEach(e=>e.remove());return}
+  const o={duration:650,easing:E,fill:'both'};
+  n.animate([{transform:`translateY(${dir*105}%)`},{transform:'none'}],o);
+  old.forEach(e=>{const from=getComputedStyle(e).transform;e.animate([{transform:from},{transform:`translateY(${-dir*105}%)`}],o).finished.then(()=>e.remove(),()=>{})});
+}
+function caption(i,dir){const w=W[i];slide($('c1'),w.title,dir);slide($('c2'),w.en,dir);slide($('c3'),w.sub,dir);
+  $('line').setAttribute('aria-valuenow',i+1);$('line').setAttribute('aria-valuetext',w.title)}
+
+/* ───── المسطرة ───── */
+const line=$('line');
+Object.entries({role:'slider',tabindex:0,'aria-valuemin':1,'aria-valuemax':N}).forEach(a=>line.setAttribute(...a));
+line.innerHTML=(()=>{let h='',last='';for(let i=0;i<N;i++){const major=W[i].sec!==last;last=W[i].sec;const p=i/(N-1)*100;
+  h+=`<u class="${major?'m':''}" style="right:${p}%"></u>`;
+  if(major)h+=`<span class="${['الاسم','الخطوط','الأيقونات'].includes(last)?'min':''}" style="right:${p}%">${last}</span>`;
+  if(i<N-1)for(let j=1;j<4;j++)h+=`<u style="right:${p+j*25/(N-1)}%;height:4px"></u>`}return h+'<em></em>'})();
+const dotEl=line.querySelector('em');
+const goTo=i=>{const base=Math.round(target);let d=mod(i-base,N);if(d>N/2)d-=N;target=base+d};
+line.addEventListener('click',e=>{const r=line.getBoundingClientRect();goTo(Math.round(clamp(1-(e.clientX-r.left)/r.width,0,1)*(N-1)))});
+
+/* ───── ألياف القطن في الخلفية ───── */
+const cv=$('fluff'),cx=cv.getContext('2d');let puffs=[];
+const puff=document.createElement('canvas');puff.width=puff.height=96;{const c=puff.getContext('2d');c.translate(48,48);
+  for(const [x,y,r] of [[0,-14,22],[-17,2,20],[17,2,20],[-8,15,17],[9,15,17]]){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,'rgba(255,252,248,.95)');g.addColorStop(1,'rgba(255,252,248,0)');c.fillStyle=g;c.fillRect(-48,-48,96,96)}}
+function sizeFluff(){const d=Math.min(2,devicePixelRatio||1);cv.width=vw*d;cv.height=vh*d;cx.setTransform(d,0,0,d,0,0);
+  if(!puffs.length)puffs=Array.from({length:16},(_,i)=>({x:(i*.618)%1*vw,y:(i*.377+.1)%1*vh,r:14+(i*7%5)*8,p:i*1.7,vx:0,vy:0}));drawFluff(0,0)}
+function drawFluff(now,dt){cx.clearRect(0,0,vw,vh);
+  for(const p of puffs){const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy)||1;
+    if(d<150&&dt){const f=(150-d)*3*dt;p.vx+=dx/d*f;p.vy+=dy/d*f}
+    p.vx*=Math.exp(-1.6*dt);p.vy*=Math.exp(-1.6*dt);
+    p.x=mod(p.x+40+(p.vx+Math.sin(now/2600+p.p)*9+5)*dt,vw+80)-40;p.y=mod(p.y+40+(p.vy-7+Math.cos(now/3100+p.p)*6)*dt,vh+80)-40;
+    cx.drawImage(puff,p.x-p.r,p.y-p.r,p.r*2,p.r*2)}}
+
+/* ───── المؤشر ───── */
+const cur=q('.cur');let cxp=mx,cyp=my;
+function cursor(dt){const k=1-Math.exp(-16*dt);cxp+=(mx-cxp)*k;cyp+=(my-cyp)*k;cur.style.transform=`translate(${cxp}px,${cyp}px)`}
+const under=(x,y)=>document.elementFromPoint(x,y);
+function aim(){const el=under(mx,my),t=el?.closest?.('.t');hover=t&&!open?+t.dataset.v:-1;
+  if(cur.classList.contains('live'))cur.className='cur live '+(el?.closest?.('button,.line,#art,.zoom img')?'btn':t?(onCover()&&Math.abs(rel(hover,s))<.5?'open':'spine'):'')}
+const onCover=()=>{const w=W[mod(Math.round(s),N)];return !open&&Math.abs(target-s)<.3&&Math.abs(mx-vw/2)<w.cw*.55&&Math.abs(my-cy)<w.ch*.55};
+
+/* ───── الحلقة الرئيسية ───── */
+const ring=q('.ring');let last=0;
+function step(now,dt){
+  if(calm)s=target;else s+=(target-s)*(1-Math.exp(-(dragging?18:5.2)*dt));
+  if(Math.abs(s-START)>4*N){const k=Math.trunc((s-START)/N)*N;s-=k;target-=k;if(dragging)drag.t0-=k}
+  const a=mod(Math.round(s),N);if(a!==active){caption(a,active<0?0:Math.sign(target-s)||1);active=a}
+  const cover=onCover()&&!dragging,ky=1-Math.exp(-7*dt),w=W[a];
+  ty+=((calm?0:cover?(mx-vw/2)/(.55*w.cw)*7:(mx-vw/2)/vw*4)-ty)*ky;tx+=((calm||!cover?0:-(my-cy)/(w.ch/2)*4)-tx)*ky;
+  place(dt);
+  const i0=Math.floor(s),f=s-i0,m0=mod(i0,N),m1=mod(i0+1,N),want=m1<m0?(f<.5?m0:m1):m0+f;
+  dot=Math.abs(want-dot)>3||calm?want:dot+(want-dot)*(1-Math.exp(-14*dt));dotEl.style.left=(1-dot/(N-1))*100+'%';
+  ring.style.transform=`scale(${open?0:smooth(Math.max(0,1-Math.abs(target-s)*3))})`;const out=vw-w.cw>140;ring.style.left=vw/2-w.cw/2+(out?-36:24)+'px';ring.style.top=cy+w.ch/2+(out?-23:36)+'px';
+  cursor(dt);if(!open&&!calm)drawFluff(now,dt);
+}
+function loop(now){const dt=Math.min(.05,(now-last)/1000||0);last=now;step(now,dt);requestAnimationFrame(loop)}
+
+/* ───── السحب والعجلة ولوحة المفاتيح ───── */
+const drag={};let wheelT;
+shelf.addEventListener('pointerdown',e=>{if(e.button||open)return;Object.assign(drag,{x:e.clientX,t0:target,id:e.pointerId,moved:false,on:true})});
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;if(!cur.classList.contains('live')){cxp=mx;cyp=my;cur.classList.add('live')}
+  if(drag.on&&e.pointerId===drag.id){const dx=e.clientX-drag.x;if(!drag.moved&&Math.abs(dx)>5){drag.moved=dragging=true;shelf.classList.add('drag');try{shelf.setPointerCapture(e.pointerId)}catch{}}
+    if(drag.moved)target=drag.t0+dx/((ws+gap)*(vw<768?2.2:1.8))}
+  aim()});
+function release(e){if(!drag.on||e.pointerId!==drag.id)return;drag.on=false;dragging=false;shelf.classList.remove('drag');
+  if(drag.moved){target=Math.round(target);return}
+  if(e.type==='pointercancel')return;
+  const t=under(e.clientX,e.clientY)?.closest('.t');if(!t)return;
+  const r=Math.round(rel(+t.dataset.v,Math.round(target)));if(r)target=Math.round(target)+r;else show()}
+addEventListener('pointerup',release);addEventListener('pointercancel',release);
+addEventListener('wheel',e=>{if(open)return;const d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?-e.deltaX:e.deltaY;
+  target+=clamp(d*(e.deltaMode?30:1),-140,140)/(ws+gap)*.3;clearTimeout(wheelT);wheelT=setTimeout(()=>target=Math.round(target),160)},{passive:true});
+const move=d=>{target=Math.round(target)+d;if(open){s=target;active=mod(target,N);caption(active,0);fill(d)}};
+$('next').onclick=$('dnext').onclick=()=>move(1);$('prev').onclick=$('dprev').onclick=()=>move(-1);
+addEventListener('keydown',e=>{
+  if(e.key==='Escape'){if(zoomed)unzoom();else if(open)hide()}
+  else if(zoomed)return;
+  else if(e.key==='ArrowLeft'){e.preventDefault();move(1)}
+  else if(e.key==='ArrowRight'){e.preventDefault();move(-1)}
+  else if(e.key==='Enter'&&!open&&!e.target.closest('button')){e.preventDefault();show()}});
+
+/* ───── صفحة التفاصيل: ورقة تكبر من التصميم، والصورة تتفتح كالقطن ───── */
+const sheet=$('sheet'),main=q('main');let bloomId=0;
+function fill(dir){
+  const w=W[active],art=$('art'),pic=$('pic');
+  slide($('d1'),w.sec,dir);slide($('d2'),w.title,dir);slide($('d3'),w.en,dir);slide($('d4'),w.body,dir);
+  $('chips').replaceChildren(...(w.id==='colors'?HEX:[]).map(h=>{const b=document.createElement('button');b.innerHTML=`<i style="background:${h}"></i><span>${h}</span>`;
+    b.onclick=async()=>{const t=b.lastChild;try{await navigator.clipboard.writeText(h);t.textContent='تم النسخ'}catch{t.textContent='تعذّر النسخ'}setTimeout(()=>t.textContent=h,1200)};return b}));
+  const H=1000*w.h/w.w;art.setAttribute('viewBox',`0 0 1000 ${H}`);art.setAttribute('width',1000);art.setAttribute('height',H);art.style.width='100%';art.style.height='auto';art.setAttribute('aria-label',w.title);
+  for(const e of [pic,$('edge')]){e.setAttribute('width',1000);e.setAttribute('height',H)}
+  pic.setAttribute('href',w.src);bloom(H,dir?0:520);
+}
+function bloom(H,delay){
+  const pic=$('pic'),edge=$('edge'),g=$('lobes'),me=++bloomId;
+  if(calm){pic.removeAttribute('mask');edge.style.display='';return}
+  const m=$('bloom');Object.entries({x:0,y:0,width:1000,height:H}).forEach(a=>m.setAttribute(...a));
+  // فصوص زهرة القطن: خمس دوائر حول المركز ثم دائرة الوسط
+  const L=[[500,H*.3,0],[320,H*.46,90],[680,H*.46,150],[400,H*.72,220],[610,H*.72,280],[500,H*.5,60]];
+  g.innerHTML=L.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="0"/>`).join('');edge.style.display='none';pic.setAttribute('mask','url(#bloom)');
+  const t0=performance.now()+delay;
+  (function grow(now){if(me!==bloomId)return;let done=true;
+    L.forEach(([,,d],i)=>{const t=clamp((now-t0-d)/1200,0,1);if(t<1)done=false;g.children[i].setAttribute('r',t?820*(t<.45?.42*(1-(1-t/.45)**3):.42+.58*((t-.45)/.55)**2):0)});
+    if(done){pic.removeAttribute('mask');edge.style.display=''}else requestAnimationFrame(grow)})(performance.now());
+}
+const coverClip=()=>{const t=T.find((_,v)=>Math.abs(rel(v,target))<.5),r=t.card.getBoundingClientRect();return `inset(${r.top}px ${vw-r.right}px ${vh-r.bottom}px ${r.left}px round 3px)`};
+function show(){
+  if(open||busy)return;target=Math.round(target);s=target;tx=ty=0;place(0);active=mod(target,N);caption(active,0);
+  const from=coverClip();open=true;busy=true;hover=-1;fill(0);sheet.scrollTop=0;sheet.classList.add('on');main.inert=true;aim();
+  const a=sheet.animate([{clipPath:from},{clipPath:'inset(0px 0px 0px 0px round 0px)'}],{duration:calm?1:1050,easing:'cubic-bezier(.76,0,.18,1)',fill:'both'});
+  if(!calm)document.querySelectorAll('.txt .mask>span').forEach((e,i)=>e.animate([{transform:'translateY(110%)'},{transform:'none'}],{duration:900,delay:560+i*75,easing:E,fill:'both'}));
+  a.finished.then(()=>{a.cancel();busy=false;$('close').focus({preventScroll:true})},()=>{});
+}
+function hide(){
+  if(!open||busy)return;busy=true;place(0);
+  const a=sheet.animate([{clipPath:'inset(0px 0px 0px 0px round 0px)'},{clipPath:coverClip()}],{duration:calm?1:850,easing:'cubic-bezier(.76,0,.18,1)',fill:'both'});
+  a.finished.then(()=>{sheet.classList.remove('on');a.cancel();main.inert=false;open=busy=false;bloomId++;line.focus({preventScroll:true});line.blur()},()=>{});
+}
+$('close').onclick=hide;
+
+/* ───── الحجم الكامل ───── */
+const zoom=$('zoom'),zimg=$('zimg');let zoomed=false;
+function fit(big,px=.5,py=.5){const w=W[active],k=Math.min(vw/w.w,vh/w.h)*(big?Math.max(2.4,vh/w.h/(vw/w.w)):1);
+  zoom.classList.toggle('big',big);zimg.style.width=w.w*k+'px';zimg.style.height=w.h*k+'px';zoom.scrollTo((w.w*k)*px-vw/2,(w.h*k)*py-vh/2)}
+function zoomIn(){const w=W[active];zimg.src=w.src;zimg.alt=w.title;zoomed=true;zoom.dir='ltr';zoom.classList.add('on');sheet.inert=true;fit(false);
+  zoom.animate([{clipPath:'inset(50% 0)'},{clipPath:'inset(0% 0)'}],{duration:calm?1:700,easing:'cubic-bezier(.76,0,.18,1)',fill:'both'});$('zclose').focus({preventScroll:true})}
+function unzoom(){zoomed=false;sheet.inert=false;zoom.animate([{clipPath:'inset(0% 0)'},{clipPath:'inset(50% 0)'}],{duration:calm?1:500,easing:'cubic-bezier(.76,0,.18,1)',fill:'both'}).finished.then(()=>{if(!zoomed)zoom.classList.remove('on')},()=>{});$('full').focus({preventScroll:true})}
+$('full').onclick=zoomIn;$('art').addEventListener('click',zoomIn);$('zclose').onclick=unzoom;
+zimg.onclick=e=>{const r=zimg.getBoundingClientRect();fit(!zoom.classList.contains('big'),(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)};
+
+/* ───── البداية ───── */
+addEventListener('resize',()=>{measure();if(zoomed)fit(false)});
+measure();requestAnimationFrame(loop);
+const intro=$('intro');
+if(calm)intro.remove();else{const hold=s;target=hold;
+  intro.animate([{clipPath:'inset(0 0 0 0)'},{clipPath:'inset(0 0 100% 0)'}],{duration:950,delay:1100,easing:'cubic-bezier(.76,0,.18,1)',fill:'both'}).finished.then(()=>intro.remove(),()=>intro.remove());
+  setTimeout(()=>{if(target===hold)target=hold+3},1500)}
+}
+</script>
+</body>
+</html>
