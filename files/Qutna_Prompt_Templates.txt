@@ -1,0 +1,157 @@
+﻿قوالب البرومت · مشروع قُطنة
+Qutna Prompt Templates
+==============================
+للتدريب · ورشة «من الفكرة إلى المنتج»
+
+قواعد سريعة
+- غيّري شيئًا واحدًا في كل جولة.
+- صِفي المشكلة بدقة: «الأعواد كتلة في الوسط» وليس «النتيجة سيئة».
+- لا تطلبي من أداة التوليد رسم الشعار أو الباترن: ولّدي الجدران سادة، ثم ركّبي الأصل في Photoshop.
+- احفظي البرومت والنتيجة ورقم النسخة معًا.
+
+------------------------------
+١) القالب العربي (للتحليل والتخطيط في Claude أو ChatGPT)
+------------------------------
+الهدف: [ماذا تريدين بالضبط؟ جملة واحدة]
+السياق: [المشروع، الجمهور، أين سيُستخدم الناتج]
+المراجع المرفقة: الصورة ١ = [..]، الصورة ٢ = [..]، الصورة ٣ = [..]
+وصف التصميم: [الشكل، الخامة، الألوان بأكواد HEX، الإضاءة، الزاوية]
+القيود: لا تغيّر [الشعار/الباترن/النص]. لا تضف [..]. حافظ على [..]
+المقاسات والمخرجات: [المقاس، الدقة، الصيغة، عدد النسخ]
+المراجعة: اعرض نسخة واحدة أولًا، وانتظر ملاحظاتي قبل المتابعة.
+
+------------------------------
+٢) English template (image generation: Magnific / ChatGPT)
+------------------------------
+[Goal] Premium photorealistic product photograph of [object] shown in the reference image.
+[Keep] Same camera angle, shape, proportions and layout. Do not redesign, do not add or remove any element, no new text.
+[Describe] [material + texture], [colors with HEX], [lighting direction], [mood].
+[Exclude] No logo redraw, no pattern, no extra props.
+[Output] [aspect ratio], whole object visible, generous empty margin, plain [grey] background.
+
+------------------------------
+٣) مثال مكتمل بالأجزاء السبعة (قُطنة)
+------------------------------
+الهدف: ولّد صورة منتج واقعية لعبوة قُطنة المغلقة.
+السياق: مشروع جامعي لعلامة أعواد قطن. العبوة زهرة بخمس بتلات، بغطاء متصل.
+المراجع: الصورة ١ هي المرجع المعتمد، والصورة ٢ هي الداي لاين، والصورة ٣ هي دليل الهوية.
+وصف التصميم: كرتون مطفي بملمس ألياف، وإضاءة Softbox من أعلى اليسار، على خلفية رمادية سادة.
+القيود: لا تُعد رسم الشعار ولا الباترن. الجدران سادة #783B50، ولا نصوص جديدة.
+المقاسات والمخرجات: دقة 4K، زاوية ثلاثة أرباع، والعبوة كاملة مع هامش فارغ.
+المراجعة: اعرض نسخة واحدة أولًا، وسأرسل ملاحظاتي قبل أي نسخة أخرى.
+
+------------------------------
+٤) أمثلة فعلية من تنفيذ المشروع (Magnific)
+------------------------------
+[WD] تحويل رندر إلى صورة واقعية · Google Nano Banana Pro · 2026-12-15
+Turn this 3D render into a real premium commercial studio product photograph of the exact same object. Keep the exact same camera angle, framing, box shape, proportions, open lid position, printed artwork, wave stripes, colors and layout — do not redesign, do not add or remove any element, no text changes. Make it photographically real: printed matte paperboard with fine paper fiber texture and subtle satin sheen, crisp slightly rounded board edges with visible board thickness, soft studio softbox light from the upper left with gentle fill, natural soft shadows and ambient occlusion inside the box and under the lid, realistic hinge where the lid joins the base. The cotton swabs: identical natural bamboo sticks all the same length and thickness, neatly stacked, with soft fluffy fibrous white cotton tips. Plain seamless light grey studio background, soft contact shadow under the box.
+
+[UP] تعديل Retouch بعد ملاحظات النتيجة الأولى · Google Nano Banana Pro · 2026-12-15
+The open box is generously filled about 85-90% full with many identical natural bamboo cotton swabs lying horizontally in neat, even layers that fill the whole flower-shaped interior right up to the curved inner walls, following the petal shape, not a rectangular block in the middle. All swabs are the same length and thickness, with soft smooth fluffy oval white cotton tips. Subtle natural variation in position and slight angles, a few swabs gently crossing, realistic soft contact shadows between swabs and against the inner walls, same soft studio light from the upper left. Photorealistic premium product photography.
+
+[BH] صورة العبوة بجدران سادة لتركيب الهوية الأصلية · Google Nano Banana Pro · 2026-12-16
+Premium commercial studio product photograph of ONLY the closed flower-shaped box shown on the left of the reference image, same three-quarter camera angle, same shape, same scalloped five-lobed outline, same proportions and closure. Real printed rigid paperboard box: the lid top is warm ivory with the same composition as the reference (logo area top right, cotton flower line drawing on the left, the yellow, pink and light blue waves at the bottom, thin golden yellow outline around the lid edge). Make the outer side walls plain solid deep berry (#783B50) with NO pattern, no flowers, no dots — completely plain matte berry paper. Realistic matte paper texture with soft satin sheen, crisp board edges with slight thickness, soft studio softbox light from the upper left, gentle realistic shading and contact shadow. Plain seamless light grey background. Photorealistic, high-end packaging photography, not a vector illustration.
+
+------------------------------
+٥) عناصر الحملة المنفصلة (خلفية رمادية سادة)
+------------------------------
+[خلفية عاجية] · GPT 2.6
+Empty seamless studio backdrop in warm ivory (#F5EEE5) paper sweep, soft diffused daylight from the upper left, very gentle gradient and subtle natural paper texture, soft floor-to-wall curve, no objects, no props, no text, premium photorealistic cosmetic advertising background, tall vertical composition
+
+[خلفية توتي] · GPT 2.6
+Empty seamless studio backdrop in deep berry color (#783B50) matte paper sweep, soft diffused light from the upper left with a gentle lighter glow behind center, subtle paper texture, soft floor-to-wall curve, no objects, no props, no text, premium photorealistic cosmetic advertising background, tall vertical composition
+
+[خلفية أزرق ضبابي] · GPT 2.6
+Empty minimalist photography studio backdrop, seamless curved paper sweep in soft mist blue (#A9BBC0), soft diffused studio key light from the upper left, gentle gradient falloff and subtle floor shadow, large clean empty space, no objects, no text, premium commercial product photography background, photorealistic, matte paper texture
+
+[لوزة قطن] · GPT 2.6
+A single natural open cotton boll with fluffy white cotton and dry brown bracts, realistic macro product photography, isolated on a plain solid medium grey background, soft studio light from the upper left, sharp fine fiber detail, whole object visible with generous empty margin, no leaves, no shadow on the background, no text
+
+[فرع قطن] · Google Nano Banana 3
+A small cluster of three dried natural cotton bolls on a short dry brown twig, open bolls with fluffy white cotton and dry brown sepals, no green leaves, isolated on a plain flat mid-grey background, soft studio light from the upper left, photorealistic product photography, generous empty margin
+
+[كومة قطن] · GPT 2.6
+A soft heap of fluffy white natural cotton balls and loose cotton tufts piled together, isolated on a plain flat mid-grey background, soft diffused studio light from the upper left, realistic fibrous texture, photorealistic macro product photography, no other objects, generous empty margin around the subject
+
+[ألياف القطن] · GPT 2.6
+Thin wispy strands of pulled white cotton fibers floating, airy translucent cotton wisps, isolated on a plain flat dark charcoal background, soft studio light from the upper left, photorealistic macro photography, no other objects, generous empty margin
+
+[منصة قطنية] · GPT 2.6
+A single large soft fluffy cloud-like mass of pure white natural cotton fibers, shaped like a floating cushion platform with a slightly flattened top surface, isolated on a plain solid medium grey background, soft studio light from the upper left, realistic fine fiber detail, premium product photography, entire object visible with generous empty margin around it, no shadow on the background, no text
+
+[عود ماكرو] · GPT 2.6
+Extreme macro close-up of a single bamboo cotton swab lying diagonally, natural light bamboo stick with fluffy white cotton tips on both ends, isolated on a plain flat mid-grey background, soft studio light from the upper left, photorealistic macro product photography, sharp fiber detail, generous empty margin
+
+[أعواد متناثرة] · GPT 2.6
+A few bamboo cotton swabs casually scattered and crossing each other, natural light bamboo sticks with fluffy white cotton tips, top-down view, isolated on a plain flat mid-grey background, soft studio light from the upper left, photorealistic product photography, generous empty margin
+
+[يد تمسك عودًا] · Google Nano Banana 3
+An elegant feminine hand with soft natural skin and short clean nude manicured nails gently holding a single bamboo cotton swab between thumb and index finger, wrist entering from the right edge of the frame, isolated on a plain flat mid-grey background, soft studio light from the upper left, photorealistic beauty product photography, no jewelry, generous empty margin
+
+[يد تلتقط] · Google Nano Banana 3
+An elegant feminine hand with soft natural skin and short clean nude manicured nails reaching down from the top of the frame in a delicate pinching gesture, as if picking a small item from a box below, empty fingers, isolated on a plain flat mid-grey background, soft studio light from the upper left, photorealistic beauty photography, no jewelry, generous empty margin
+
+[يدان بالقطن] · Google Nano Banana 3
+Two elegant feminine hands with soft natural skin and short nude manicured nails gently cupped together palms up holding a soft fluffy cloud of white cotton, isolated on a plain flat mid-grey background, soft studio light from the upper left, photorealistic beauty photography, no jewelry, generous empty margin
+
+[ساتان وردي] · GPT 2.6
+A flowing soft draped piece of silky matte satin fabric in cotton rose pink (#D9A6A8), elegant gentle folds and waves, isolated on a plain flat mid-grey background, soft studio light from the upper left, photorealistic product photography, no other objects, generous empty margin
+
+[موسلين عاجي] · GPT 2.6
+A soft loosely folded and draped warm ivory (#F5EEE5) cotton muslin fabric with natural gentle wrinkles, isolated on a plain flat mid-grey background, soft studio light from the upper left, photorealistic product photography, no other objects, generous empty margin
+
+[شريط توتي] · GPT 2.6
+A long flowing ribbon of matte satin-silk fabric in deep berry color (#783B50), floating in mid-air in a smooth elegant S-curve with soft folds, isolated on a plain solid light grey background, soft studio light from the upper left, realistic fabric texture, not glossy, entire ribbon visible with generous empty margin, no shadow on the background, no text
+
+[منصة عرض] · GPT 2.6
+A low round cylindrical display podium in warm ivory (#F5EEE5) matte plaster, empty top, seen from slightly above at a three-quarter angle, isolated on a plain flat mid-grey background, soft studio light from the upper left, photorealistic product photography, no objects on it, generous empty margin
+
+[منصتان] · GPT 2.6
+Two stacked round display podiums, a wider low one in cotton rose pink (#D9A6A8) with a smaller taller one in butter yellow (#F0CE83) on top, matte plaster finish, empty tops, slightly above three-quarter view, isolated on a plain flat mid-grey background, soft studio light from the upper left, photorealistic product photography, generous empty margin
+
+[ظل نافذة] · GPT 2.6
+Soft natural window light shadow pattern falling diagonally across a plain white wall, gentle blurred window frame shadows from the upper left, warm afternoon light, high-key, no objects, no plants, no leaves, photographic light overlay texture for compositing
+
+[كيس التعبئة من المرجع] · GPT 2.6
+Product photograph of exactly the same Qutna refill pouch shown in the reference image (the stand-up refill pouch in the social post): warm ivory kraft-paper stand-up pouch with a deep berry and gold curved band at the bottom, hang hole at the top, the original Qutna logo and its printed Arabic text, and a clear window showing white cotton swabs with natural bamboo sticks. Keep the pouch shape, colors, layout and printed text exactly as in the reference, do not redesign or add anything, no recycling symbols. Front view, standing upright, isolated alone on a plain solid medium grey background, soft studio key light from the upper left, premium commercial product photography, photorealistic, whole pouch visible with generous empty margin, no shadow on the background
+
+------------------------------
+٦) برومتات مشاهد الفيديو (Canva · Video Clip) · مكتوبة للعرض استنادًا إلى الفيديو المعتمد
+------------------------------
+1. حقل القطن (0–5.2s)
+Golden-hour cotton field, open cotton bolls in the foreground, warm low sun in the background, slow forward dolly through the plants, shallow depth of field, calm natural mood, 16:9, no text, no logo.
+
+2. لوزة القطن (5.2–10.37s)
+Extreme macro of a single open cotton boll backlit by warm sunset light, soft fibers glowing, very slow push-in, shallow depth of field, 16:9, no text, no logo.
+
+3. رأس العود (10.37–14.4s)
+Macro product shot of one bamboo cotton swab tip standing upright against a deep berry (#783B50) studio background, soft rim light, slow rotation, 16:9, no text, no logo.
+
+4. فتح العبوة (14.4–19.57s)
+Close-up of a woman's hand unfastening a gold snap and lifting the hinged lid of a flower-shaped paperboard box with deep berry walls, soft daylight on a cream surface, smooth natural motion, 16:9, no text, no logo.
+
+5. الأعواد (19.57–21.6s)
+Top-down close-up of neatly stacked bamboo cotton swabs inside an open flower-shaped box with a cream interior, soft light, gentle camera glide, 16:9, no text, no logo.
+
+6. الترتيب (21.6–24.73s)
+Two hands gently arranging bamboo cotton swabs inside an open flower-shaped box on a soft blue-grey surface, calm motion, soft daylight, 16:9, no text, no logo.
+
+7. الختام (24.73–30.02s)
+Hero shot on a deep berry backdrop: an open flower-shaped box beside a cream refill pouch and a cotton branch, soft studio light, very slow push-in, clean space for the logo, 16:9, no text.
+
+------------------------------
+٧) برومت السيناريو والتعليق الصوتي
+------------------------------
+اكتب سيناريو لفيديو إعلاني مدته ٣٠ ثانية لعلامة «قُطنة» لأعواد القطن.
+الرسالة: النعومة تبدأ من الطبيعة، والعبوة تبقى وتُعاد تعبئتها.
+قسّمه إلى ٧ مشاهد في جدول: الوقت، المشهد، حركة الكاميرا، التعليق الصوتي، الصوت والموسيقى.
+التعليق بالفصحى مع التشكيل، ولا يتجاوز ٦٠ كلمة، مع (وقفة) حيث يلزم.
+ثم اكتب لكل مشهد برومت فيديو بالإنجليزية، لا يطلب أي شعار أو نص على الشاشة.
+
+نص التعليق (مثال · ElevenLabs):
+مِنْ حُقُولِ القُطْنِ… تَبْدَأُ الحِكَايَة. (وقفة)
+لَمْسَةٌ نَاعِمَةٌ، مِنَ الطَّبِيعَةِ إِلَيْكِ.
+أَعْوَادُ قُطْنٍ طَبِيعِيَّة، فِي عُبْوَةٍ عَلَى شَكْلِ زَهْرَة.
+افْتَحِيهَا كُلَّ يَوْم، وَاحْتَفِظِي بِهَا دَائِمًا. (وقفة)
+وَعِنْدَمَا تَنْتَهِي الأَعْوَاد… جَدِّدِيهَا بِكِيسِ التَّعْبِئَة.
+قُطْنَة… لِلنُّعُومَةِ شَكْلٌ آخَر.
