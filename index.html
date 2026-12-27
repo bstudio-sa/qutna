@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قُطنة من الفكرة إلى المنتج</title>
+<meta name="claude:search" content="دراسة حالة تعليمية متصلة بالعربية لمشروع قُطنة لأعواد القطن، لطالبات التصميم: كيف تبدئين مشروعًا، وكيف تجمعين التغذية البصرية وتبنين المود بورد، ثم الهوية والعبوة والداي لاين والتطوير بالذكاء الاصطناعي والتطبيقات والحملة والإعلان المرئي والدليل التفاعلي. فيها دليل عملي لكتابة البرومت مع أداة لبنائه، وشرح استخدام ChatGPT وClaude وMagnific وElevenLabs وCanva، وكيف تربطين الذكاء الاصطناعي بهذه المواقع عبر الموصلات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@200..700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#FBF8F3;--paper2:#F3ECE2;--ink:#2A1A20;--ink2:#5E4A51;--mute:#8E7D82;--line:#E5DBCF;--berry:#783B50;--berry2:#5E2C3E;--rose:#D9A6A8;--mist:#A9BBC0;--butter:#F0CE83;--ivory:#F5EEE5;--blush:#F3E8E9;--top:64px;--bot:0px;--padx:clamp(20px,4.2vw,84px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--top) + 8px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 clamp(16px,1.06vw,19px)/1.75 "IBM Plex Sans Arabic","Readex Pro",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Readex Pro",sans-serif;margin:0;line-height:1.15;color:var(--ink)}
+h2{font-size:clamp(34px,3.6vw,66px);font-weight:500;letter-spacing:-.01em}
+h3{font-size:clamp(22px,1.75vw,32px);font-weight:500}
+h4{font-size:clamp(15px,1.05vw,18px);font-weight:600}
+p{margin:0 0 .8em}b,strong{font-weight:600}
+img{max-width:100%;display:block}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+a{color:var(--berry)}
+:focus-visible{outline:3px solid var(--butter);outline-offset:2px}
+.en{direction:ltr;unicode-bidi:isolate}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.eyebrow{font:500 13px "Readex Pro";letter-spacing:.06em;color:var(--berry);display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--berry)}
+.lead{font-size:clamp(17px,1.28vw,23px);color:var(--ink2);line-height:1.7;max-width:52ch;margin-top:14px}
+.body{color:var(--ink2);max-width:60ch}
+.rule{height:1px;background:var(--line);margin:22px 0}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;margin:18px 0 0;font-size:.95em}
+.kv dt{font:500 13px "Readex Pro";color:var(--berry);padding-top:3px}
+.kv dd{margin:0;color:var(--ink2)}
+.list{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:9px}
+.list li{position:relative;padding-inline-start:22px;color:var(--ink2)}
+.list li::before{content:"";position:absolute;inset-inline-start:0;top:.75em;width:8px;height:1px;background:var(--berry)}
+.list li b{color:var(--ink)}
+.num-list{counter-reset:n;list-style:none;padding:0;margin:12px 0 0;display:grid;gap:11px}
+.num-list li{counter-increment:n;display:grid;grid-template-columns:34px 1fr;gap:10px;color:var(--ink2)}
+.num-list li::before{content:counter(n,arabic-indic);font:500 15px "Readex Pro";color:var(--berry);border:1px solid var(--line);border-radius:50%;width:30px;height:30px;display:grid;place-items:center}
+.num-list li b{color:var(--ink)}
+/* figures */
+figure{margin:0}
+.fig{position:relative}
+.fig img,.fig video{width:100%;border-radius:6px}.fig>img{max-height:calc(100vh - var(--top) - var(--bot) - 210px);width:auto;max-width:100%;margin-inline:auto;object-fit:contain}
+.fig.frame{background:var(--paper2);border-radius:10px;padding:clamp(14px,2vw,34px)}
+.fig.frame img{border-radius:4px}
+.fig figcaption,.cap{font:400 13px "Readex Pro";color:var(--mute);margin-top:10px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.fig.max img{max-height:calc(100vh - var(--top) - var(--bot) - 140px);width:auto;margin-inline:auto;object-fit:contain}
+.shot{border-radius:10px;overflow:hidden;box-shadow:0 30px 70px -40px #2a1a2088,0 0 0 1px #0000000f;background:#1e1e1e}
+.shot{width:fit-content;max-width:100%;margin-inline:auto}.shot img{border-radius:0;max-height:calc(100vh - var(--top) - var(--bot) - 150px);width:auto;max-width:100%}
+.zoomable{cursor:zoom-in}
+
+/* badges */
+.bd{display:inline-flex;align-items:center;gap:6px;font:500 11.5px "Readex Pro";letter-spacing:.02em;padding:3px 10px;border-radius:999px;white-space:nowrap;vertical-align:middle}
+.bd::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.bd.rec{background:#EFE4E8;color:var(--berry)}
+.bd.shot{background:#E6ECEE;color:#36565f}
+.bd.edu{background:#FBF0D6;color:#8a6520}
+.bd.draft{background:#FBE5E2;color:#b03a2e}
+.bd.wip{background:var(--ink);color:var(--butter)}
+
+/* section cover */
+.cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,100px);align-items:center;min-height:100%}
+.cover .n{font:200 clamp(90px,13vw,240px)/0.85 "Readex Pro";color:var(--berry);letter-spacing:-.04em}
+.cover h2{font-size:clamp(38px,4.4vw,84px);margin-top:18px}
+.cover .lead{max-width:40ch}
+.cover .toc{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+.cover .toc span{font:400 13px "Readex Pro";color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+
+/* cards & grids */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,28px)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,28px)}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.4vw,24px)}
+.card{border-top:1px solid var(--ink);padding-top:14px}
+.card h3{margin-bottom:8px}.card p{color:var(--ink2);font-size:.95em;margin:0}
+.card .k{font:500 12px "Readex Pro";color:var(--berry);margin-bottom:8px;display:block}
+.tile{background:var(--paper2);border-radius:10px;padding:18px}
+.tile h4{margin-bottom:6px}.tile p{margin:0;color:var(--ink2);font-size:.92em}
+
+/* tools */
+.tool-row{display:grid;grid-template-columns:200px 1fr auto;gap:22px;align-items:start;padding:16px 0;border-top:1px solid var(--line)}
+.tool-row h3 span{display:block;font:400 13px "Readex Pro";color:var(--mute);margin-top:4px}
+.tool-row p{margin:0;color:var(--ink2)}
+.lnk{display:inline-flex;align-items:center;gap:6px;font:400 13.5px "Readex Pro";color:var(--berry);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.lnk::after{content:"↗";font-size:12px}.lnk:hover{border-color:var(--berry)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips span{font:400 13px "Readex Pro";background:var(--paper2);border-radius:999px;padding:3px 10px;color:var(--ink2)}
+table{border-collapse:collapse;width:100%;font-size:.92em}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 13px "Readex Pro";color:var(--berry)}
+td{color:var(--ink2)}td b{color:var(--ink)}
+
+/* prompts */
+.prompt{position:relative;background:#22161B;color:#F2E7DE;border-radius:10px;padding:18px 18px 14px;margin-top:14px}
+.prompt .src{display:block;font:400 12px "Readex Pro";color:#C9A9B4;margin-bottom:10px;padding-inline-end:90px}
+.prompt pre{margin:0;white-space:pre-wrap;font:13.5px/1.7 ui-monospace,Consolas,monospace;direction:ltr;text-align:left;max-height:34vh;overflow:auto}
+.prompt pre.ar{direction:rtl;text-align:right;font:400 15px/1.8 "IBM Plex Sans Arabic"}
+.prompt .cp{position:absolute;top:12px;inset-inline-end:12px;background:var(--butter);color:#2A1A20;border:0;border-radius:999px;padding:4px 14px;font:500 12.5px "Readex Pro";min-height:30px}
+.prompt mark{background:none;color:inherit;border-bottom:2px solid;padding-bottom:1px}
+.anat{display:grid;gap:8px}
+.anat div{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:baseline;padding:10px 0;border-top:1px solid var(--line)}
+.anat div b{font:500 15px "Readex Pro";display:flex;align-items:center;gap:8px}
+.anat div b i{width:10px;height:10px;border-radius:2px;flex:none}
+.anat div span{color:var(--ink2)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vs>div{border-radius:10px;padding:18px}
+.vs .bad{background:#F6ECEA}.vs .good{background:#EAF0EC}
+.vs h4{margin-bottom:8px}.vs pre{white-space:pre-wrap;font:13px/1.65 ui-monospace,Consolas,monospace;direction:ltr;text-align:left;margin:0;color:var(--ink)}
+.vocab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.vocab div{border-top:1px solid var(--ink);padding-top:10px}
+.vocab b{font:500 15px "Readex Pro";display:block;margin-bottom:6px}
+.vocab code{display:block;font:12.5px/1.6 ui-monospace,Consolas,monospace;direction:ltr;text-align:left;color:var(--berry);background:var(--paper2);border-radius:6px;padding:6px 8px;margin-top:4px}
+
+/* before/after */
+.ba{position:relative;width:min(100%,calc((100vh - var(--top) - var(--bot) - 140px) * var(--arn,1)));margin-inline:auto;aspect-ratio:var(--ar,1/1);touch-action:none;user-select:none;border-radius:8px;overflow:hidden;background:#fff}
+.ba>div{position:absolute;inset:0}
+.ba img{width:100%;height:100%;object-fit:contain;pointer-events:none}
+.ba .clip{clip-path:inset(0 0 0 50%)}
+.ba .handle{position:absolute;top:0;bottom:0;right:auto;width:2px;background:#fff;left:50%;box-shadow:0 0 0 1px #0003;z-index:2;cursor:ew-resize}
+.ba .handle::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:var(--ink);border-radius:50%;width:42px;height:42px;display:grid;place-items:center;box-shadow:0 4px 14px #0003}
+.ba .t{position:absolute;top:12px;font:500 12px "Readex Pro";background:#2a1a20d9;color:#fff;border-radius:999px;padding:3px 10px;z-index:3}
+
+/* hotspots */
+.hs{position:relative;width:fit-content;max-width:100%;margin-inline:auto}
+.hs .pt{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#c0392b;color:#fff;border:2px solid #fff;font:600 14px "Readex Pro";box-shadow:0 0 0 6px #c0392b33;z-index:2}
+.hs .pt.on{background:var(--ink);box-shadow:0 0 0 8px #2a1a2033}
+.hs-info{border-top:1px solid var(--line);padding-top:12px;min-height:96px}
+.hs-info b{color:#c0392b}
+
+/* stepper */
+.stepper{display:grid;gap:12px}
+.st-stage{position:relative;background:#FCFAF6;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.st-stage svg{display:block;width:100%;height:auto;max-height:calc(100vh - var(--top) - var(--bot) - 150px)}
+.st-ctrl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.st-ctrl button{border:1px solid var(--line);background:var(--paper);border-radius:999px;min-height:40px;min-width:40px;padding:0 14px;font:400 14px "Readex Pro"}
+.st-ctrl button.pri{background:var(--berry);color:#fff;border-color:var(--berry)}
+.st-dots{display:flex;gap:6px;margin-inline-start:auto}
+.st-dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.st-dots i.on{background:var(--berry)}
+.st-text h4{margin-bottom:4px}.st-text p{margin:0;color:var(--ink2)}
+.st-text .k{font:500 12px "Readex Pro";color:var(--berry)}
+
+/* layers */
+.layers{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.layers label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font:400 13.5px "Readex Pro";cursor:pointer;background:var(--paper)}
+.layers input{accent-color:var(--berry)}
+.layers i{width:14px;height:14px;border-radius:3px}
+
+/* palette */
+.pal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-radius:10px;overflow:hidden;min-height:46vh}
+.pal div{padding:18px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13px;line-height:1.6}
+.pal b{font:500 17px "Readex Pro";margin-bottom:4px}
+.pal span{font-family:ui-monospace,Consolas,monospace;direction:ltr;text-align:right;font-size:12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;border-radius:999px;padding:4px 14px;font:400 13px "Readex Pro";min-height:32px}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+
+/* dieline viewer */
+#dv{position:relative;width:min(100%,calc((100vh - var(--top) - var(--bot) - 110px) * 1.277));margin-inline:auto;aspect-ratio:1290/1010;background:#fff;overflow:hidden;touch-action:none;cursor:grab;border-radius:8px;border:1px solid var(--line)}
+#dvIn{position:absolute;left:0;top:0;transform-origin:0 0}
+#dvIn img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+#dvIn .hot{position:absolute;background:var(--ink);color:#fff;border:2px solid #fff;border-radius:50%;width:30px;height:30px;font:600 13px "Readex Pro";display:grid;place-items:center}
+.lgd i{display:inline-block;width:22px;height:0;border-top:2px solid;vertical-align:middle}
+#fold{position:relative;width:min(100%,calc((100vh - var(--top) - var(--bot) - 90px) * 1.333));margin-inline:auto;aspect-ratio:4/3;background:radial-gradient(circle at 50% 35%,#fff,#EFE7DC);border-radius:10px;overflow:hidden}
+#fold canvas{display:block;width:100%;height:100%}
+#foldStage{position:absolute;top:12px;right:12px;background:var(--ink);color:#fff;border-radius:999px;padding:3px 12px;font:400 13px "Readex Pro";z-index:2}
+#foldMsg{position:absolute;bottom:12px;right:12px;font:400 12px "Readex Pro";color:var(--mute);z-index:2}
+
+/* video */
+.sb{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}
+.sb button{border:0;padding:0;background:none;text-align:start;opacity:.65}
+.sb button.on{opacity:1}
+.sb img{aspect-ratio:16/9;object-fit:cover;width:100%;border-radius:4px}
+.sb span{display:block;font:400 12px "Readex Pro";color:var(--ink2);margin-top:4px}
+.tracks{margin-top:16px;display:grid;gap:6px;direction:ltr}
+.tracks .tr{display:grid;grid-template-columns:90px 1fr;gap:10px;align-items:center}
+.tracks .tr>span{font:400 12px "Readex Pro";color:var(--mute);text-align:right}
+.tracks .lane{position:relative;height:30px;background:var(--paper2);border-radius:4px;overflow:hidden}
+.tracks .clip{position:absolute;top:3px;bottom:3px;border-radius:3px;font:400 11px "Readex Pro";color:#fff;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+
+/* indesign viewer */
+#idv{display:grid;grid-template-columns:auto 240px;gap:20px;align-items:center;justify-content:center}
+#idPage{position:relative;height:calc(100vh - var(--top) - var(--bot) - 120px);max-height:820px;aspect-ratio:1080/1350;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -30px #2a1a2088}
+#idPage img{width:100%;height:100%;object-fit:cover}
+#idPage .hb{position:absolute;border-radius:30px;border:0;font:500 clamp(10px,.9vw,14px) "Readex Pro";display:grid;place-items:center;transition:background .15s,color .15s}
+#idPage .hb.normal{background:#F5EEE5;color:#783B50}
+#idPage .hb:hover,#idPage .hb.rollover{background:#D9A6A8;color:#2A1A20}
+#idPage .hb:active,#idPage .hb.click{background:#783B50;color:#F5EEE5}
+#idPage.showBtn .hb{outline:2px dashed #2a7fff;outline-offset:2px}
+#bfPanel{background:#323232;color:#ddd;border-radius:8px;padding:14px;font:12.5px "Readex Pro";direction:ltr}
+#bfPanel h4{color:#fff;font-size:13px;margin-bottom:10px}
+#bfPanel .row{display:flex;justify-content:space-between;border-bottom:1px solid #444;padding:6px 0;gap:8px}
+#bfPanel .st{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+#bfPanel .st button{background:#444;color:#ddd;border:1px solid #555;border-radius:4px;padding:6px 2px;font-size:11.5px;min-height:34px}
+#bfPanel .st button[aria-pressed=true]{background:#2a7fff;color:#fff}
+
+/* gallery */
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}
+.filters button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 14px;font:400 13.5px "Readex Pro";min-height:36px}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#gal{columns:4 260px;column-gap:16px}
+#gal figure{break-inside:avoid;margin:0 0 16px;cursor:zoom-in}
+#gal img{width:100%;border-radius:6px;background:var(--paper2)}
+#gal figcaption{font:400 12.5px "Readex Pro";color:var(--mute);margin-top:6px;display:flex;justify-content:space-between}
+#lb{position:fixed;inset:0;background:#1a1013f2;z-index:60;display:none;align-items:center;justify-content:center;padding:40px 70px 70px}
+#lb.on{display:flex}
+#lb img,#lb video{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px}
+#lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font:400 15px "Readex Pro";margin:0}
+#lb button{position:absolute;background:#ffffff1a;color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:22px}
+#lb .x{top:16px;left:16px}#lb .pv{right:14px;top:50%}#lb .nx{left:14px;top:50%}
+.dls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.dls>div{display:grid;grid-template-columns:72px 1fr auto;gap:16px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.dls img{width:72px;height:58px;object-fit:contain;background:var(--paper2);border-radius:6px}
+.dls h4{margin-bottom:2px}.dls p{margin:0;font-size:.88em;color:var(--mute)}
+.dl{border:1px solid var(--berry);background:var(--paper);color:var(--berry);border-radius:999px;padding:6px 16px;font:500 13.5px "Readex Pro";min-height:38px;white-space:nowrap}
+.dl:hover{background:var(--berry);color:#fff}
+.wipbox{border:1.5px dashed var(--line);border-radius:12px;padding:22px;display:grid;gap:6px;align-content:start}
+.wipbox b{font:500 16px "Readex Pro"}.wipbox span{color:var(--mute);font-size:.9em}
+
+
+/* campaign */
+.camp{min-height:100%;display:grid;grid-template-rows:auto auto 1fr;gap:clamp(18px,3vh,34px);align-content:start}
+.camp-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,70px);align-items:end;border-bottom:1px solid var(--line);padding-bottom:clamp(14px,2.4vh,26px)}
+.camp-head h2{font-size:clamp(36px,3.6vw,64px)}
+.camp-status .bd{font-size:14px;padding:6px 16px;margin-bottom:10px}
+.camp-status p{margin:0;color:var(--ink2);font-size:clamp(16px,1.2vw,20px);max-width:58ch}
+.outs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,26px)}
+.out{border:1px solid var(--line);border-radius:14px;padding:clamp(16px,1.6vw,26px);background:var(--paper);display:grid;gap:6px;align-content:start}
+.out.now{border-color:var(--berry);background:#FBF3F4}
+.out-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.out-n{font:300 clamp(28px,2.4vw,40px)/1 "Readex Pro";color:var(--rose)}
+.out.now .out-n{color:var(--berry)}
+.st{font:500 13px "Readex Pro";padding:4px 12px;border-radius:999px}
+.st-now{background:var(--berry);color:#fff}.st-no{background:var(--paper2);color:var(--mute)}
+.out h3{font-size:clamp(20px,1.6vw,28px)}
+.out-en{font:400 13px "Readex Pro";color:var(--mute);direction:rtl}
+.out p{margin:6px 0 0;color:var(--ink2);font-size:.95em}
+.camp-flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,3vw,56px);align-items:start;min-height:0}
+.flow{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;counter-reset:f}
+.flow li{counter-increment:f;border-top:1px solid var(--ink);padding-top:10px;display:grid;gap:2px}
+.flow li b{font:500 16px "Readex Pro";display:flex;gap:8px}.flow li b::before{content:counter(f,arabic-indic);color:var(--berry)}
+.flow li span{color:var(--ink2);font-size:.92em}
+.camp-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.camp-shots .shot img{max-height:max(130px,calc(100vh - var(--top) - var(--bot) - 495px));object-fit:cover;object-position:top}
+/* indesign specs */
+.specs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:22px;border-top:1px solid var(--ink)}
+.specs div{padding:12px 14px 4px 0;display:grid;gap:2px}
+.specs span{font:500 12px "Readex Pro";color:var(--berry)}
+.specs b{font:500 clamp(15px,1.15vw,19px) "Readex Pro"}
+.specs em{font-style:normal;font-size:.86em;color:var(--mute)}
+.pages9{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px;margin-top:22px}
+.pages9 figure{margin:0}.pages9 img{width:100%;max-height:calc(100vh - var(--top) - var(--bot) - 360px);object-position:top;aspect-ratio:4/5;object-fit:cover;border-radius:4px;box-shadow:0 0 0 1px #0000001a}
+.pages9 figcaption{font:400 12px/1.4 "Readex Pro";color:var(--ink2);margin-top:6px}
+.pages9 figcaption b{display:block;color:var(--berry);font-weight:500}
+
+/* ===== scroll layout overrides ===== */
+.fig>img,.fig.max img{max-height:78vh}
+.shot img{max-height:72vh}
+.ba{width:min(100%,calc(72vh * var(--arn,1)))}
+.st-stage svg{max-height:68vh}
+#dv{width:100%}
+#fold{width:min(100%,calc(68vh * 1.333))}
+#idPage{height:min(78vh,760px)}
+.camp-shots .shot img{max-height:360px}
+.pages9 img{max-height:none}
+.pal{min-height:300px}
+/* chrome */
+#top{position:fixed;inset:0 0 auto 0;height:var(--top);background:color-mix(in srgb,var(--paper) 93%,transparent);backdrop-filter:blur(10px);z-index:30;border-bottom:1px solid var(--line)}
+#top .bar{height:100%;display:flex;align-items:center;gap:clamp(12px,1.6vw,28px);padding:0 var(--padx)}
+#top .mark{flex:none;display:block}#top .mark img{height:28px}
+#nav{flex:1;display:flex;justify-content:center;gap:clamp(2px,.5vw,10px)}
+#nav a{position:relative;text-decoration:none;color:var(--ink2);font:400 clamp(14px,1vw,16px) "Readex Pro";padding:8px clamp(6px,.7vw,12px);border-radius:999px;white-space:nowrap;transition:color .2s,background .2s}
+#nav a:hover{background:var(--paper2);color:var(--ink)}
+#nav a.on{color:var(--berry);background:var(--blush);font-weight:500}
+#curSec{display:none;font:500 15px "Readex Pro";color:var(--ink2);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tbs{display:flex;gap:6px;flex:none}
+.tb{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 13px;font:400 13.5px "Readex Pro";color:var(--ink2);white-space:nowrap;min-height:36px}
+.tb:hover,.tb[aria-pressed=true]{border-color:var(--berry);color:var(--berry)}
+#menuBtn{display:none}
+#prg{position:absolute;inset:auto 0 -1px 0;height:2px;background:transparent}
+#prg span{position:absolute;inset:0 0 0 auto;width:0;background:var(--berry)}
+#notesP{position:fixed;inset:auto var(--padx) 16px auto;width:min(520px,44vw);max-height:44vh;overflow:auto;background:var(--ink);color:var(--ivory);border-radius:14px;padding:16px 18px;z-index:40;font-size:16px;display:none;box-shadow:0 24px 60px -20px #0007}
+#notesP.on{display:block}#notesP h4{color:var(--butter);margin-bottom:6px;font-size:14px}
+/* chapters */
+main{padding-top:var(--top)}
+.ch{padding:clamp(56px,9vh,120px) var(--padx) 0}
+.ch-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,80px);align-items:end;padding-bottom:clamp(18px,2.6vh,30px);border-bottom:1px solid var(--ink);margin-bottom:clamp(30px,5vh,60px)}
+.ch-head .kick{font:500 13px "Readex Pro";color:var(--berry);letter-spacing:.04em;margin-bottom:10px;display:block}
+.ch-head p{margin:0;color:var(--ink2);font-size:clamp(17px,1.2vw,21px);max-width:60ch}
+.blk{margin-bottom:clamp(48px,8vh,100px)}
+.blk:last-child{margin-bottom:0}
+.stage{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,3.6vw,68px);align-items:start}
+.stage.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.stage.rev>.vis{order:2}
+.stage>.txt{position:sticky;top:calc(var(--top) + 26px)}
+.k{font:500 13px "Readex Pro";color:var(--berry);display:block;margin-bottom:8px;letter-spacing:.03em}
+.txt h3{margin-bottom:6px}
+.dec{display:grid;margin:16px 0 0}
+.dec>div{display:grid;grid-template-columns:92px 1fr;gap:14px;padding:11px 0;border-top:1px solid var(--line)}
+.dec>div>b{font:500 13px "Readex Pro";color:var(--berry);padding-top:3px}
+.dec>div>span{color:var(--ink2)}
+.dec>div>span b{color:var(--ink)}
+.take{margin-top:18px;background:var(--blush);border-radius:12px;padding:14px 18px;color:var(--ink)}
+.take>b{display:block;font:500 13px "Readex Pro";color:var(--berry);margin-bottom:4px}
+.review{border:1.5px dashed #C9A9B4;border-radius:12px;padding:14px 18px;color:var(--ink2);display:grid;gap:4px;margin-top:14px;font-size:.95em}
+.review>b{font:500 13px "Readex Pro";color:var(--berry);display:flex;align-items:center;gap:8px}
+.review>b::before{content:"للمراجعة";background:var(--berry);color:#fff;border-radius:999px;padding:1px 9px;font-size:11.5px}
+.ph{border:1.5px dashed #C9A9B4;border-radius:12px;min-height:200px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--mute);background:repeating-linear-gradient(135deg,#0000 0 14px,#783b5008 14px 15px)}
+.ph b{display:block;color:var(--ink2);font:500 16px "Readex Pro";margin-bottom:4px}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.thumbs figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#fff}
+.thumbs figcaption{font:400 12.5px/1.5 "Readex Pro";color:var(--ink2);margin-top:6px}
+.vis-stack{display:grid;gap:14px}
+details.more{margin-top:clamp(22px,3vh,34px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+details.more>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 2px;font:500 17px "Readex Pro";color:var(--berry)}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary span{font:400 13.5px "IBM Plex Sans Arabic";color:var(--mute)}
+details.more>summary::after{content:"+";font:300 28px/1 "Readex Pro";color:var(--berry);flex:none}
+details.more[open]>summary::after{content:"−"}
+details.more>.in{padding:6px 0 30px}
+.sub{margin-top:clamp(28px,4vh,48px)}
+.sub>h4{margin-bottom:12px}
+.chips a{text-decoration:none}
+/* hero */
+.hero{padding-top:clamp(28px,5vh,60px)}
+.hero-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,80px);align-items:center;min-height:calc(100vh - var(--top) - 60px)}
+.hero h1{font-size:clamp(64px,8vw,150px);font-weight:500;line-height:.95;color:var(--berry)}
+.hero h1 small{display:block;font-size:.3em;font-weight:300;color:var(--ink2);margin-top:14px}
+.hero-vis img{width:100%;max-height:76vh;object-fit:contain}
+.outlist{margin-top:28px;border-top:1px solid var(--ink)}
+.outlist div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.95em}
+.outlist .bd{flex:none}
+.bd.ok{background:#E7EFE9;color:#2f6b45}
+.hint{font:400 13.5px "Readex Pro";color:var(--mute);margin-top:18px;display:flex;align-items:center;gap:8px}
+/* start chapter */
+.road{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);margin-bottom:clamp(40px,6vh,70px)}
+.road>div{padding:14px 16px 0 0;border-inline-start:1px solid var(--line);padding-inline-start:16px}
+.road>div:first-child{border-inline-start:0;padding-inline-start:0}
+.road i{font:300 34px/1 "Readex Pro";color:var(--rose);font-style:normal;display:block;margin-bottom:8px}
+.road b{font:500 17px "Readex Pro";display:block;margin-bottom:4px}
+.road span{color:var(--ink2);font-size:.92em;display:block}
+.brief{background:var(--ivory);border-radius:14px;padding:clamp(18px,2vw,30px)}
+.brief dl{display:grid;grid-template-columns:120px 1fr;gap:0;margin:0}
+.brief dt,.brief dd{padding:10px 0;border-top:1px solid #e3d6c6;margin:0}
+.brief dt{font:500 13.5px "Readex Pro";color:var(--berry)}
+.brief dd{color:var(--ink2)}
+.srcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.src{border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:6px;align-content:start;background:var(--paper);text-decoration:none;color:inherit;transition:border-color .2s}
+.src:hover{border-color:var(--berry)}
+.src b{font:500 17px "Readex Pro";color:var(--ink);display:flex;justify-content:space-between}
+.src b::after{content:"↗";color:var(--berry);font-weight:400}
+.src span{color:var(--ink2);font-size:.92em}
+.src code{font:12.5px ui-monospace,Consolas,monospace;direction:ltr;text-align:left;color:var(--berry);background:var(--paper2);border-radius:6px;padding:3px 8px;justify-self:start}
+.kwg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.kwg>div{border-top:1px solid var(--ink);padding-top:10px}
+.kwg b{font:500 15px "Readex Pro";display:block;margin-bottom:6px}
+.kwg .chips span{font-size:12.5px}
+.kwg .chips span.en{background:#EEF2F3;color:#36565f}
+/* moodboard */
+.mb{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(86px,8.5vw,150px);gap:10px;background:#fff;border-radius:14px;padding:12px;box-shadow:0 30px 70px -50px #2a1a2088}
+.mb>div{border-radius:8px;overflow:hidden;position:relative;background:var(--paper2)}
+.mb>div>img{width:100%;height:100%;object-fit:cover}
+.mb .lab{position:absolute;inset:auto 8px 8px auto;background:#2a1a20cc;color:#fff;font:500 11.5px "Readex Pro";padding:2px 9px;border-radius:999px}
+.mb .slot{border:1.5px dashed #C9A9B4;background:repeating-linear-gradient(135deg,#0000 0 12px,#783b500a 12px 13px);display:grid;place-items:center;text-align:center;padding:10px;color:var(--mute);font-size:13px;line-height:1.5}
+.mb .slot b{display:block;color:var(--ink2);font:500 14px "Readex Pro"}
+.mb .sw{display:grid;grid-template-columns:repeat(5,1fr);background:none}
+.mb .sw i{display:block}
+.mb .words{display:flex;flex-wrap:wrap;gap:6px;align-content:center;justify-content:center;padding:10px;background:var(--ivory)}
+.mb .words span{font:500 clamp(13px,1vw,17px) "Readex Pro";color:var(--berry)}
+.mb .type{display:grid;place-items:center;background:var(--berry);color:var(--ivory);font:500 clamp(28px,3vw,56px) "Readex Pro"}
+.mb .pt1{background:url(assets/pattern_tile_dark.svg) 0 0/160px}
+.mb .pt2{background:url(assets/pattern_tile_light.svg) 0 0/160px}
+/* tools chapter */
+.pb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,2.6vw,44px);align-items:start}
+.pb-form{display:grid;gap:10px}
+.pb-form label{display:grid;gap:4px}
+.pb-form label>span{font:500 13.5px "Readex Pro";display:flex;align-items:center;gap:8px}
+.pb-form label>span i{width:10px;height:10px;border-radius:3px;flex:none}
+.pb-form label>span em{font-style:normal;font-weight:400;color:var(--mute);font-size:12.5px}
+.pb-form textarea{width:100%;border:1px solid var(--line);border-radius:10px;background:#fff;padding:9px 12px;font:300 15px/1.6 "IBM Plex Sans Arabic";resize:vertical;min-height:46px}
+.pb-form textarea:focus{outline:2px solid var(--berry);outline-offset:0;border-color:transparent}
+.pb-out{position:sticky;top:calc(var(--top) + 20px)}
+.pb-out .prompt pre{max-height:58vh}
+.pb-presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.pb-presets button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 14px;font:400 13.5px "Readex Pro";min-height:36px}
+.pb-presets button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.parts>div{border-top:3px solid;padding-top:10px}
+.parts b{font:500 16px "Readex Pro";display:block}
+.parts em{font-style:normal;font:400 12px "Readex Pro";color:var(--mute);direction:ltr;display:block}
+.parts span{color:var(--ink2);font-size:.9em;display:block;margin-top:4px}
+.tg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,3vw,56px);padding:clamp(22px,3vh,34px) 0;border-top:1px solid var(--line);align-items:start}
+.tg h3{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tg h3 .bd{font-size:11.5px}
+.tg .use{color:var(--ink2);margin-top:8px}
+.tg .num-list{margin-top:0}
+.tg .tip{margin-top:12px;font-size:.92em;color:var(--ink2);background:var(--paper2);border-radius:10px;padding:10px 14px}
+.tg .tip b{color:var(--berry);font:500 13px "Readex Pro";margin-inline-end:6px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.flowd{display:grid;grid-template-columns:1fr auto 1.15fr auto 1fr;gap:12px;align-items:center;margin:8px 0 clamp(26px,4vh,44px)}
+.flowd>div{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff;text-align:center}
+.flowd>div b{font:500 17px "Readex Pro";display:block}
+.flowd>div span{color:var(--ink2);font-size:.88em;display:block;margin-top:4px}
+.flowd>div.mid{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.flowd>div.mid b{color:var(--butter)}.flowd>div.mid span{color:#e8d9dd}
+.flowd>i{font-style:normal;color:var(--berry);font-size:22px}
+.conn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.conn>div{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--paper);display:grid;gap:8px;align-content:start}
+.conn h4{font-size:18px;font-weight:500}
+.conn .num-list{font-size:.92em}
+.conn code{font:12.5px ui-monospace,Consolas,monospace;direction:ltr;unicode-bidi:isolate;background:var(--paper2);border-radius:6px;padding:2px 6px;color:var(--berry)}
+.safe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.safe>div{border-top:1px solid var(--ink);padding-top:10px}
+.safe b{font:500 15px "Readex Pro";display:block;margin-bottom:4px}
+.safe span{color:var(--ink2);font-size:.9em}
+/* finale */
+.wiprow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.wipc{border:1.5px dashed #C9A9B4;border-radius:12px;padding:12px;display:grid;gap:8px;align-content:start}
+.wipc .im{aspect-ratio:4/3;border-radius:8px;background:var(--paper2);overflow:hidden;display:grid;place-items:center;color:var(--mute);font-size:13px;text-align:center;padding:8px}
+.wipc .im img{width:100%;height:100%;object-fit:contain;background:#fff}
+.wipc b{font:500 15px "Readex Pro"}
+.wipc span{color:var(--ink2);font-size:.88em}
+footer.end{padding:clamp(40px,6vh,70px) var(--padx);margin-top:clamp(50px,8vh,100px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--mute);font:400 13.5px "Readex Pro"}
+@media(max-width:1240px){
+ #nav{display:none}#curSec{display:block}#menuBtn{display:inline-flex;align-items:center}
+ #nav.open{display:grid;position:fixed;top:var(--top);inset-inline:0;background:var(--paper);padding:8px var(--padx) 16px;border-bottom:1px solid var(--line);box-shadow:0 20px 40px -20px #0004;gap:0}
+ #nav.open a{border-radius:0;padding:14px 4px;border-bottom:1px solid var(--line);font-size:17px}
+}
+@media(max-width:1000px){
+ .stage,.stage.even,.hero-in,.ch-head,.pb,.tg{grid-template-columns:minmax(0,1fr)}
+ .stage.rev>.vis{order:0}.stage>.txt,.pb-out{position:static}
+ .hero-in{min-height:0}.hero-vis{order:-1}
+ .road{grid-template-columns:minmax(0,1fr)}.road>div{border-inline-start:0;padding:14px 0;border-top:1px solid var(--line)}
+ .srcs,.conn{grid-template-columns:minmax(0,1fr)}
+ .kwg,.parts,.safe,.thumbs,.wiprow{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .g3,.g4,.vocab{grid-template-columns:repeat(2,minmax(0,1fr))}.vs,.dls,.split,.split.even,.split.wide{grid-template-columns:minmax(0,1fr)}
+ .mb{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:120px}.mb>div{grid-column:auto!important;grid-row:auto!important}
+ .flowd{grid-template-columns:minmax(0,1fr)}.flowd>i{transform:rotate(90deg);justify-self:center}
+ .pal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #idv{grid-template-columns:minmax(0,1fr)}#idPage{height:auto;width:100%}
+ .camp-head,.camp-flow,.outs{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:minmax(0,1fr)}.camp-shots .shot img{max-height:none}
+ .pages9{grid-template-columns:repeat(3,minmax(0,1fr))}.specs{grid-template-columns:repeat(2,minmax(0,1fr))}.sb{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .tool-row{grid-template-columns:minmax(0,1fr)!important}
+ #presBtn,#fsBtn,#notesBtn{display:none}
+ .brief dl{grid-template-columns:minmax(0,1fr)}.brief dt{padding-bottom:0}.brief dd{border-top:0;padding-top:2px}
+}
+@media(max-width:560px){.g2,.g3,.thumbs,.wiprow,.kwg,.parts,.safe{grid-template-columns:minmax(0,1fr)}.dec>div{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* ===== simulations ===== */
+.tag{display:inline-flex;align-items:center;gap:6px;border-radius:30px;padding:3px 12px;font-size:13px;font-weight:500;margin-bottom:8px;align-self:flex-start}
+.tag.rec{background:var(--berry);color:var(--ivory)}.tag.smx{background:var(--mist);color:#22333a}.tag.ex{background:var(--butter);color:#3B1C28}
+.tag.rec::before{content:"●"}.tag.smx::before{content:"◐"}.tag.ex::before{content:"○"}
+.kick{font-size:14px;color:var(--soft);margin-bottom:4px}
+.sim,#artSvg{direction:ltr}
+.card4{display:grid;gap:6px;margin:4px 0 8px}
+.card4 div{display:grid;grid-template-columns:78px 1fr;gap:10px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:16.5px}
+.card4 div b{color:var(--berryX);font-weight:600;font-size:14.5px;padding-top:2px}
+.card4 .tl{direction:ltr;unicode-bidi:isolate}
+.slist{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0}
+.slist button{border:1.5px solid var(--line);background:var(--card);border-radius:20px;min-width:34px;height:34px;font-size:13.5px;padding:0 8px}
+.slist button.on{background:var(--berry);color:var(--ivory);border-color:var(--berry)}
+.stitle{font-size:clamp(20px,1.6vw,26px);font-weight:500;color:var(--ink);margin:2px 0 6px}
+.sim{position:relative;display:flex;flex-direction:column;width:100%;height:100%;background:#262626;border-radius:16px;overflow:hidden;color:#ddd;font-family:"Readex Pro",sans-serif}
+.sim-bar{height:34px;flex:none;background:#323232;display:flex;align-items:center;gap:2px;padding:0 10px;font-size:13.5px;border-bottom:1px solid #1d1d1d}
+.sim-bar .app{font-weight:600;color:#fff;margin-right:10px;padding:2px 8px;border-radius:5px;background:#5a2a3b}
+.sim-bar span{padding:3px 10px;border-radius:5px}.sim-bar span.on{background:#4b6ef5;color:#fff}
+.sim-body{flex:1;display:flex;min-height:0}
+.sim-tools{width:48px;flex:none;background:#333;display:flex;flex-direction:column;gap:4px;padding:8px 5px;border-right:1px solid #1d1d1d}
+.sim-tools b{height:36px;border-radius:7px;display:grid;place-items:center;color:#ddd;font:600 14px ui-monospace,Consolas,monospace;position:relative}
+.sim-tools b.on{background:#4b6ef5;color:#fff}
+.sim-tools b i{position:absolute;right:2px;bottom:1px;font:9px ui-monospace;opacity:.7;font-style:normal}
+.sim-stage{flex:1;position:relative;background:#4a4a4a;overflow:hidden}
+.sim-panel{width:230px;flex:none;background:#2f2f2f;border-left:1px solid #1d1d1d;font-size:12.5px;padding:8px;overflow:auto}
+.sim-panel h5{margin:0 0 6px;font-size:12.5px;color:#fff;font-weight:500}
+.sim-ctrl{height:52px;flex:none;background:#1c1c1c;display:flex;align-items:center;gap:6px;padding:0 10px;direction:rtl}
+.sim-ctrl button{background:#333;border:1px solid #444;color:#eee;border-radius:9px;min-width:44px;height:38px;font-size:15px;padding:0 10px}
+.sim-ctrl button.play{background:var(--butter);color:#3B1C28;border-color:var(--butter);font-weight:600;min-width:100px}
+.sim-ctrl select{background:#333;color:#eee;border:1px solid #444;border-radius:9px;height:38px;padding:0 8px;font-size:14px}
+.sim-ctrl .sc{margin-inline-start:auto;font-size:13.5px;color:#bbb}
+.sim-cursor{position:absolute;left:0;top:0;width:28px;height:28px;pointer-events:none;z-index:40;transform:translate(-2px,-2px)}
+.sim-cursor .rip{position:absolute;left:-12px;top:-12px;width:28px;height:28px;border-radius:50%;border:3px solid var(--butter);opacity:0}
+.sim-cursor.click .rip{animation:rip .45s ease-out}
+@keyframes rip{from{opacity:1;transform:scale(.3)}to{opacity:0;transform:scale(1.6)}}
+.sim-menu{position:absolute;z-index:35;background:#3a3a3a;border:1px solid #555;border-radius:8px;box-shadow:0 10px 30px #0008;padding:4px;min-width:230px;font-size:13.5px;display:none}
+.sim-menu div{padding:6px 12px;border-radius:5px;display:flex;justify-content:space-between;gap:20px}
+.sim-menu div.hl{background:#4b6ef5;color:#fff}
+.sim-menu div em{font-style:normal;opacity:.7;font-size:12px}
+.sim-dialog{position:absolute;z-index:34;left:50%;top:50%;transform:translate(-50%,-50%);background:#3a3a3a;border:1px solid #555;border-radius:10px;box-shadow:0 16px 40px #000a;padding:12px 14px;min-width:300px;font-size:13.5px;display:none}
+.sim-dialog h5{margin:0 0 10px;font-size:14px;color:#fff;font-weight:500}
+.sim-dialog .f{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:6px 0}
+.sim-dialog .f span.v{background:#222;border:1px solid #555;border-radius:5px;min-width:96px;padding:3px 8px;text-align:left;font-family:ui-monospace,Consolas,monospace;color:#fff;min-height:24px}
+.sim-dialog .f span.v.focus{border-color:#4b6ef5;box-shadow:0 0 0 2px #4b6ef555}
+.sim-dialog .ok{display:flex;justify-content:flex-end;gap:8px;margin-top:10px}
+.sim-dialog .ok span{background:#4b6ef5;color:#fff;border-radius:6px;padding:4px 14px}
+.sim-dialog .ok span.c{background:#555}
+.sim-dialog .chk{display:inline-block;width:14px;height:14px;border:1px solid #888;border-radius:3px;vertical-align:middle;margin-right:6px}
+.sim-dialog .chk.on{background:#4b6ef5;border-color:#4b6ef5}
+.ab{position:absolute;background:#fff;box-shadow:0 4px 20px #0006}
+.lp{display:flex;align-items:center;gap:6px;padding:4px 6px;border-bottom:1px solid #3a3a3a;font-size:12px}
+.lp .eye{width:16px;text-align:center}.lp.sel{background:#3d4f8f}
+
+#rs-stage .br{position:absolute;inset:10px;background:#fff;border-radius:10px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);color:#333}
+#rs-stage .site{display:flex;flex-direction:column;min-height:0;border-right:1px solid #eee}
+#rs-stage .url{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid #eee;font-size:13px;direction:ltr}
+#rs-stage .url .lg{font-weight:700;padding:2px 10px;border-radius:14px;color:#fff;font-family:"Readex Pro"}
+#rs-stage .url .q{flex:1;background:#f1f1f1;border-radius:18px;padding:5px 12px;min-height:28px;font-family:ui-monospace,Consolas,monospace}
+#rs-stage .res{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:10px;align-content:start;overflow:hidden}
+#rs-stage .res .c{position:relative;border-radius:10px;overflow:hidden;background:#eee;aspect-ratio:3/4;transition:.3s}
+#rs-stage .res .c img{width:100%;height:100%;object-fit:cover}
+#rs-stage .res .c .ph{width:100%;height:100%;display:grid;place-items:center;text-align:center;font-size:12.5px;padding:6px;color:#fff;font-family:"Readex Pro";direction:rtl}
+#rs-stage .res .c .why{position:absolute;inset:auto 4px 4px 4px;border-radius:6px;font-size:12px;padding:2px 6px;color:#fff;display:none;font-family:"Readex Pro";direction:rtl}
+#rs-stage .res .c.keep{outline:3px solid #3ea86a}#rs-stage .res .c.keep .why{display:block;background:#3ea86a}
+#rs-stage .res .c.rej{opacity:.45;filter:grayscale(1)}#rs-stage .res .c.rej .why{display:block;background:#c94a4a}
+#rs-stage .mood{background:#faf6f0;padding:10px;display:flex;flex-direction:column;gap:6px}
+#rs-stage .mood h6{margin:0;font-size:14px;color:#783B50;font-family:"Readex Pro";direction:rtl;font-weight:500}
+#rs-stage .mood .g{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:6px;min-height:0}
+#rs-stage .mood .g>div{border-radius:8px;overflow:hidden;background:#eee;animation:sin .4s;min-height:0}#rs-stage .mood .ph{width:100%;height:100%;display:grid;place-items:center;text-align:center;font-size:11.5px;color:#fff;padding:4px;direction:rtl}
+#rs-stage .mood .g img{width:100%;height:100%;object-fit:cover}
+
+
+#pw-stage .comp{position:absolute;inset:14px;background:#1f1f1f;border-radius:12px;display:flex;flex-direction:column;padding:14px;gap:9px;direction:rtl;overflow:auto}
+#pw-stage .ln{display:grid;grid-template-columns:124px 1fr;gap:10px;align-items:start;font-size:15.5px;opacity:0;transition:opacity .3s}
+#pw-stage .ln.on{opacity:1}
+#pw-stage .ln b{border-radius:8px;padding:5px 8px;color:#3B1C28;font-weight:500;text-align:center;font-size:14px}
+#pw-stage .ln span{color:#f3e6dc;line-height:1.55;min-height:24px}
+#pw-stage .send{align-self:flex-start;background:#4b6ef5;color:#fff;border-radius:8px;padding:6px 18px;font-size:14px;opacity:0}
+
+
+#it-stage{background:#2a2a2a}
+#it-stage .pane{position:absolute;inset:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:12px}
+#it-stage .pp{background:#1c1c1c;border-radius:10px;padding:12px;overflow:auto;font:13.5px/1.55 ui-monospace,Consolas,monospace;color:#f3e6dc;white-space:pre-wrap}
+#it-stage .pp h6{font:500 14px "Readex Pro";color:var(--butter);margin:0 0 8px;direction:rtl;white-space:normal}
+#it-stage .im{position:relative;background:#ece8e2;border-radius:10px;overflow:hidden}
+#it-stage .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .5s}
+#it-stage .im svg{position:absolute;inset:0;width:100%;height:100%}
+#it-stage .lab{position:absolute;top:8px;right:8px;background:#3B1C28d9;color:#fff;font:14px "Readex Pro";padding:3px 10px;border-radius:8px;z-index:3;direction:rtl}
+
+
+#ids-stage .spread{position:absolute;inset:14px;display:grid;place-items:center}
+#ids-stage .pg{position:relative;height:100%;aspect-ratio:1080/1350;background:#fff;box-shadow:0 6px 24px #0007}
+#ids-stage .pg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s}
+#ids-stage .pg .mg{position:absolute;inset:5%;border:1.5px solid #e049b0;pointer-events:none;opacity:0;transition:.3s}
+#ids-stage .pg .fr{position:absolute;border:1.5px solid #4b6ef5;display:none;z-index:3}
+#ids-stage .pg .fr::before,#ids-stage .pg .fr::after{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent 49.5%,#4b6ef5 50%,transparent 50.5%),linear-gradient(to top left,transparent 49.5%,#4b6ef5 50%,transparent 50.5%)}
+#ids-stage .pg .bx{position:absolute;border-radius:30px;display:none;place-items:center;font:500 12px "Readex Pro";transition:background .25s,color .25s;z-index:4}
+#idPages{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+#idPages div{aspect-ratio:4/5;background:#444;border-radius:2px;overflow:hidden;opacity:.25;transition:.3s}#idPages div.on{opacity:1}
+#idPages img{width:100%;height:100%;object-fit:cover}
+
+.v3{--card:#fff;--berryX:#783B50;--soft:#5E4A51;--bg2:#F3ECE2;--ivory:#F5EEE5;--mist:#A9BBC0;--rose:#D9A6A8;--butter:#F0CE83}
+.dark .v3{--card:#33222A;--berryX:#F0CE83;--soft:#E2D2D6;--bg2:#3D2A33}
+.simblk{margin-top:clamp(30px,4.5vh,54px);padding:clamp(16px,1.8vw,26px);border-radius:18px;background:linear-gradient(135deg,#ffffffcc,#ffffff66);border:1px solid var(--line);box-shadow:0 30px 70px -50px #2a1a2066}
+.dark .simblk{background:#ffffff08}
+.simhd{display:flex;align-items:center;gap:10px;margin-bottom:14px;font:500 15px "Readex Pro";color:var(--berry)}
+.simhd::before{content:"▶";display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--berry);color:#fff;font-size:12px}
+.dark .simhd::before{color:#2A1A20}
+.lay3{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(16px,2vw,32px);align-items:stretch}
+.txt3{display:flex;flex-direction:column;gap:4px}
+.txt3 .tag{align-self:flex-start}
+.vis3{height:min(74vh,680px);min-height:440px;position:relative}
+.vis3 .sim{height:100%}
+@media(max-width:1000px){.lay3{grid-template-columns:minmax(0,1fr)}.vis3{height:560px;min-height:0;order:-1}.sim-panel{display:none}}
+@media(max-width:560px){.vis3{height:460px}.sim-ctrl{gap:4px;padding:0 6px}.sim-ctrl button{min-width:38px;padding:0 6px}.sim-ctrl button.play{min-width:80px}.sim-ctrl .sc{display:none}}
+
+/* ===== visual pass ===== */
+.ch{padding-bottom:clamp(64px,10vh,130px)}
+.ch.tone-ivory{background:var(--ivory)}
+.ch.tone-sand{background:#EFE6DA}
+.ch-head h2{font-size:clamp(46px,5.6vw,104px);font-weight:500;letter-spacing:-.02em}
+.ch-head .kick{display:flex;align-items:center;gap:10px}
+.ch-head .kick::before{content:"";width:22px;height:22px;background:url(assets/icon_boll.svg) center/contain no-repeat;flex:none}
+.dark{--ink:#F5EEE5;--ink2:#E2D2D6;--mute:#B9A3AA;--line:#ffffff26;--paper:#33222A;--paper2:#3D2A33;--blush:#47293A;--berry:#F0CE83;background:#2A1A20;color:var(--ink)}
+.dark .st-now{color:#2A1A20}.dark .out.now{background:#3f2733;border-color:#F0CE83}
+.dark .bd.wip{background:#F0CE83;color:#2A1A20}.dark .bd.rec{background:#ffffff1a;color:#F0CE83}.dark .bd.ok{background:#ffffff1a;color:#bfe3c9}
+.dark .ch-head .kick::before{filter:brightness(0) invert(.9) sepia(.6) saturate(3) hue-rotate(5deg)}
+.dark .shot{box-shadow:0 30px 70px -30px #000c,0 0 0 1px #ffffff14}
+.dark a{color:#F0CE83}
+/* hero */
+.ch.hero{padding-top:0;padding-bottom:0;background:var(--paper)}
+.hero-band{position:relative;margin:0 calc(-1*var(--padx));padding:clamp(30px,6vh,70px) var(--padx) clamp(40px,7vh,80px);background:#5E2C3E;color:#F5EEE5;overflow:hidden;isolation:isolate}
+.hero-band::before{content:"";position:absolute;inset:0;background:url(assets/pattern_tile_dark.svg) 0 0/220px;opacity:.55;z-index:-2}
+.hero-band::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 30% 50%,#F5EEE533,transparent 70%),linear-gradient(90deg,#5E2C3E 0%,#5E2C3Ee6 38%,#5E2C3E55 100%);z-index:-1}
+.hero-band .hero-in{min-height:calc(100vh - var(--top) - 120px)}
+.hero h1{color:#F5EEE5}.hero h1 small{color:#F0CE83;font-weight:400}
+.hero .lead{color:#EAD9DD}
+.hero .outlist{border-color:#F5EEE555}
+.hero .outlist div{border-color:#ffffff1f;color:#F5EEE5}
+.hero .bd.ok{background:#ffffff1c;color:#cfe9d6}.hero .bd.draft{background:#ffffff1c;color:#ffc2b8}.hero .bd.wip{background:#F0CE83;color:#2A1A20}
+.hero .hint{color:#E2C9CF}
+.hero-vis{position:relative}
+.hero-vis img{filter:drop-shadow(0 40px 50px #1a0a10aa);animation:float 7s ease-in-out infinite}
+.hero-vis figcaption{justify-content:center}.hero-vis .bd.rec{background:#ffffff1c;color:#F0CE83}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:26px}
+.stats div{border-top:1px solid #F5EEE555;padding-top:8px}
+.stats b{display:block;font:300 clamp(30px,3vw,52px)/1 "Readex Pro";color:#F0CE83}
+.stats span{font:400 13px "Readex Pro";color:#E2C9CF}
+.marq{direction:ltr;margin:0 calc(-1*var(--padx));overflow:hidden;background:#F5EEE5;padding:18px 0;border-bottom:1px solid var(--line)}
+.marq-t{display:flex;gap:16px;width:max-content;direction:ltr;animation:marq 60s linear infinite}
+.marq:hover .marq-t{animation-play-state:paused}
+.marq-t img{height:clamp(150px,17vw,240px);width:auto;border-radius:10px;background:#fff;cursor:zoom-in;transition:transform .4s}
+.marq-t img:hover{transform:scale(1.04)}
+@keyframes marq{to{transform:translateX(-50%)}}
+/* motion */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.marq-t,.hero-vis img{animation:none}}
+.fig img,.thumbs img,#gal img,.g3 img,.g2 img{transition:transform .5s ease,box-shadow .5s}
+.thumbs figure:hover img,.g3 figure:hover img,.g2 figure:hover img,#gal figure:hover img{transform:translateY(-4px);box-shadow:0 22px 40px -24px #2a1a2088}
+.src,.conn>div,.out,.tg{transition:transform .3s,border-color .3s,box-shadow .3s}
+.src:hover,.conn>div:hover{transform:translateY(-3px);box-shadow:0 18px 40px -28px #2a1a2077}
+.take{border-inline-start:3px solid var(--berry)}
+@media(max-width:1000px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-band::after{background:linear-gradient(180deg,#5E2C3E55,#5E2C3Ef2 45%)}}
+
+/* ===== v8: optional details, notice, small campaign ===== */
+details.more.opt{border-color:var(--line);background:color-mix(in srgb,var(--paper2) 55%,transparent);border-radius:14px;border:1px solid var(--line);padding:0 18px;margin-top:clamp(18px,2.6vh,28px)}
+details.more.opt+details.more.opt{margin-top:10px}
+details.more.opt>summary{flex-wrap:wrap;gap:4px 12px;font-size:16px}
+details.more.opt>summary .ot{flex-basis:100%;font:500 11.5px "Readex Pro";letter-spacing:.04em;color:var(--mute);display:flex;align-items:center;gap:6px}
+details.more.opt>summary .ot::before{content:"";width:8px;height:8px;border-radius:50%;border:1.5px solid var(--mute)}
+details.more.opt>summary>span:not(.ot){flex:1}
+details.more.opt[open]{background:var(--paper)}
+.dark details.more.opt{background:#ffffff08}
+.optblk{margin-top:clamp(30px,4vh,48px)}
+.optflow .ch-head{margin-bottom:24px}
+.notice{display:grid;gap:2px;margin:12px 0 4px;padding:12px 16px;border-radius:12px;background:#EEF2F3;border-inline-start:4px solid #5f8790;color:#2c4a51}
+.notice b{font:600 15px "Readex Pro";color:#25434a}
+.notice span{font-size:.92em}
+.camp-mini{border:1.5px dashed #F0CE8899;border-radius:18px;padding:clamp(18px,2.2vw,30px)}
+.cm-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:end}
+.cm-head h3{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cm-head p{margin:0;color:var(--ink2)}
+.cm-st{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cm-st li{display:grid;gap:4px;align-content:start;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.cm-st li b{font:500 16px "Readex Pro"}.cm-st .st{justify-self:start}
+@media(max-width:1000px){.cm-head,.cm-st{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header id="top">
+ <div class="bar">
+  <a class="mark" href="#start" aria-label="البداية"><img src="assets/logo.svg" alt="قُطنة"></a>
+  <nav id="nav" aria-label="مراحل الرحلة"></nav>
+  <span id="curSec"></span>
+  <div class="tbs">
+   <button class="tb" id="menuBtn" aria-expanded="false" aria-controls="nav">☰ المراحل</button>
+   <button class="tb" id="notesBtn" aria-pressed="false" title="ملاحظات المحاضِرة (N)">الملاحظات</button>
+   <button class="tb" id="presBtn" title="يفتح تبويبًا بالملاحظات والمؤقت">وضع المحاضِرة</button>
+   <button class="tb" id="fsBtn" title="ملء الشاشة (F)">ملء الشاشة</button>
+  </div>
+ </div>
+ <div id="prg"><span id="progB"></span></div>
+</header>
+<aside id="notesP" aria-live="polite"></aside>
+
+<main>
+
+<!-- ===================== البداية ===================== -->
+<section class="ch hero" id="start" data-nav="الفكرة">
+
+<div class="hero-band"><div class="blk hero-in" data-n="c1">
+  <div>
+    <h1>قُطنة<small>من الفكرة إلى المنتج</small></h1>
+    <p class="lead">هوية بصرية وعبوة قابلة لإعادة التعبئة لعلامة أعواد قطن. في كل مرحلة: النتيجة الحقيقية أولًا، ثم القرارات وراءها باختصار.</p>
+    <div class="outlist">
+      <div><span>الهوية البصرية ودليلها</span><span class="bd ok">مكتملة</span></div>
+      <div><span>العبوة وكيس إعادة التعبئة</span><span class="bd ok">الصور النهائية مكتملة</span></div>
+      <div><span>الداي لاين</span><span class="bd edu">مثال تعليمي</span></div>
+      <div><span>التطبيقات والقرطاسية والهدايا</span><span class="bd ok">مكتملة</span></div>
+      <div><span>الإعلان المرئي</span><span class="bd ok">مكتمل</span></div>
+      <div><span>الدليل التفاعلي في InDesign</span><span class="bd ok">مكتمل</span></div>
+      <div><span>الحملة الإعلانية</span><span class="bd wip">قيد التطوير</span></div>
+    </div>
+    <div class="stats"><div><b data-c="8">٨</b><span>أدوات</span></div><div><b data-c="29">٢٩</b><span>عنصرًا مولّدًا</span></div><div><b data-c="7">٧</b><span>مشاهد فيديو</span></div><div><b data-c="9">٩</b><span>صفحات دليل تفاعلي</span></div></div>
+    <p class="hint">↓ تابعي بالتمرير، أو اختاري مرحلة من الشريط العلوي.</p>
+  </div>
+  <figure class="hero-vis fig"><img class="zoomable" src="assets/final_closed.webp" alt="عبوة قُطنة الزهرية مغلقة"><figcaption><span class="bd rec">من ملفات المشروع</span> العبوة النهائية</figcaption></figure>
+</div></div>
+<div class="marq" aria-label="أعمال مكتملة من المشروع"><div class="marq-t"><img class="zoomable" src="assets/final_open.webp" alt="العبوة مفتوحة"><img class="zoomable" src="assets/m_bcards.webp" alt="بطاقة العمل"><img class="zoomable" src="assets/m_gift_women.webp" alt="صندوق هدية"><img class="zoomable" src="assets/stationery_board.webp" alt="لوحة القرطاسية"><img class="zoomable" src="assets/final_pouch.webp" alt="كيس إعادة التعبئة"><img class="zoomable" src="assets/m_pop.webp" alt="ستاند العرض"><img class="zoomable" src="assets/m_envelope.webp" alt="المغلف"><img class="zoomable" src="assets/m_gift_men.webp" alt="صندوق هدية"><img class="zoomable" src="assets/m_thanks.webp" alt="بطاقة الشكر"><img class="zoomable" src="assets/final_closed.webp" alt="العبوة مغلقة"><img src="assets/final_open.webp" alt="" aria-hidden="true"><img src="assets/m_bcards.webp" alt="" aria-hidden="true"><img src="assets/m_gift_women.webp" alt="" aria-hidden="true"><img src="assets/stationery_board.webp" alt="" aria-hidden="true"><img src="assets/final_pouch.webp" alt="" aria-hidden="true"><img src="assets/m_pop.webp" alt="" aria-hidden="true"><img src="assets/m_envelope.webp" alt="" aria-hidden="true"><img src="assets/m_gift_men.webp" alt="" aria-hidden="true"><img src="assets/m_thanks.webp" alt="" aria-hidden="true"><img src="assets/final_closed.webp" alt="" aria-hidden="true"></div></div>
+
+<div class="blk" data-n="c1b">
+  <div class="stage">
+    <figure class="vis fig frame"><img class="zoomable" src="assets/id_1.webp" alt="صفحة اسم العلامة من دليل الهوية"><figcaption><span class="bd rec">دليل الهوية · ص١</span> صفحة «اسم العلامة»</figcaption></figure>
+    <div class="txt">
+      <span class="k">١ · البريف في قُطنة</span>
+      <h3>اسم قصير يحمل المنتج كله</h3>
+      <div class="dec">
+        <div><b>المنتج</b><span>أعواد قطن طبيعية: ١٠٠ عود بطول ٧ سم.</span></div>
+        <div><b>الاسم</b><span>«قُطنة» هي القطعة الصغيرة من القطن، وهي بالضبط ما يحمله طرف العود. اسم مألوف يُنطق بسهولة ويُحفظ من أول مرة.</span></div>
+        <div><b>المشكلة</b><span>عبوات أعواد القطن غالبًا بلاستيكية ومتشابهة، وتنتهي مهمتها مع آخر عود.</span></div>
+        <div><b>الهدف</b><span>هوية تعبّر عن النعومة والنقاء والطبيعة، وعبوة ورقية تبقى وتُعاد تعبئتها، وتطبيقات متسقة.</span></div>
+        <div><b>المخرجات</b><span>هوية كاملة، عبوة وكيس تعبئة، قرطاسية وهدايا وستاند، حملة، فيديو، وملف InDesign تفاعلي.</span></div>
+      </div>
+      <div class="review"><b>وصف الجمهور</b><span>الوصف المتاح مستنتج من قيم الهوية: «من تهتم بروتين العناية اليومي وتفضّل عبوة جميلة تحتفظ بها». لا توجد دراسة جمهور مكتوبة في ملفات المشروع؛ أضيفيها هنا إن وُجدت.</span></div>
+      <div class="take"><b>خلاصة للتطبيق</b>اكتبي البريف في خمسة أسطر قبل أي رسم: المنتج، الجمهور، المشكلة، الهدف، المخرجات. كل قرار لاحق يُقاس على هذه الأسطر.</div>
+    </div>
+  </div>
+
+
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>كيف نبدأ مشروعًا؟ <span>البريف، والبحث، والتغذية البصرية، والمود بورد، مع محاكاة البحث</span></summary><div class="in"><div class="optflow">
+  <div class="ch-head">
+    <div><span class="kick">قبل أي تصميم</span><h2>كيف نبدأ؟</h2></div>
+    <p>أغلب المشاريع الضعيفة تبدأ من الشكل. المشروع القوي يبدأ من سؤال واضح، ثم بحث، ثم لوحة مزاج تحدد الاتجاه قبل فتح أي برنامج.</p>
+  </div>
+  <div class="road">
+    <div><i>١</i><b>البريف</b><span>ما المنتج؟ لمن؟ ما المشكلة؟ ما المخرجات المطلوبة؟</span></div>
+    <div><i>٢</i><b>البحث</b><span>المنافسون، المنتج نفسه، وما يحبه الجمهور وما يزعجه.</span></div>
+    <div><i>٣</i><b>التغذية البصرية</b><span>جمع مراجع كثيرة من مصادر مختلفة، ثم الفرز.</span></div>
+    <div><i>٤</i><b>المود بورد</b><span>لوحة واحدة تحدد الإحساس: اللون، الملمس، الخط، الشكل.</span></div>
+    <div><i>٥</i><b>الاتجاه</b><span>كلمات مفتاحية وقرار واحد واضح تبدئين منه التصميم.</span></div>
+  </div>
+  <p class="cap" style="margin-top:-30px;margin-bottom:40px"><span class="bd edu">منهجية تعليمية عامة</span> تنطبق على أي مشروع، وقُطنة مثال عليها.</p>
+
+  <div class="sub">
+    <div class="stage even" style="align-items:start">
+      <div class="brief">
+        <span class="k">قالب بريف للتطبيق</span>
+        <dl>
+          <dt>المنتج</dt><dd>ما هو بالضبط؟ مقاسه، كميته، سعره التقريبي.</dd>
+          <dt>الجمهور</dt><dd>من يشتريه؟ أين يستخدمه؟ ما الذي يهمه عند الاختيار؟</dd>
+          <dt>المشكلة</dt><dd>ما الضعف في المنتجات المنافسة أو في التغليف الحالي؟</dd>
+          <dt>الإحساس</dt><dd>ثلاث كلمات فقط: مثل «ناعم، نقي، دافئ».</dd>
+          <dt>المخرجات</dt><dd>قائمة مرقمة بكل ما سيُسلَّم، مع المقاسات.</dd>
+          <dt>القيود</dt><dd>الخامة، الميزانية، طريقة الطباعة، الموعد.</dd>
+        </dl>
+      </div>
+      <div>
+        <span class="k">٢ · البحث قبل التصميم</span>
+        <h3>أسئلة البحث الثلاثة</h3>
+        <ol class="num-list" style="margin-top:16px">
+          <li><div><b>المنتج:</b> كيف يُستخدم؟ ما مقاسه الفعلي؟ ما الذي يجب أن تحميه العبوة؟</div></li>
+          <li><div><b>المنافسون:</b> صوّري أو اجمعي ١٠ عبوات من السوق، واكتبي ما يتكرر فيها؛ المتكرر هو ما يجب أن تتجنبيه أو تتفوقي عليه.</div></li>
+          <li><div><b>الجمهور:</b> ما الذي يجعله يحتفظ بالعبوة أو يرميها؟ اسألي ٥ أشخاص حقيقيين.</div></li>
+        </ol>
+        <div class="take"><b>استعيني بالذكاء الاصطناعي هنا</b>اطلبي من ChatGPT أو Claude تنظيم البحث، لا اختراعه: «هذه ملاحظاتي عن ١٠ عبوات منافسة، استخرج ما يتكرر وما ينقص، في جدول».</div>
+      </div>
+    </div>
+  </div>
+</div><div class="optblk">
+  <div class="stage rev">
+    <figure class="vis fig"><div class="shot" style="background:#262624"><img class="zoomable" src="assets/shot_claude_cloudref.webp" alt="المرجع الذي أرسلته المصممة في محادثة Claude"></div><figcaption><span class="bd shot">لقطة حقيقية</span> مرجع أسلوب أُرسل أثناء تطوير العبوة: «ابغاه زي كذا».</figcaption></figure>
+    <div class="txt">
+      <span class="k">٣ · التغذية البصرية</span>
+      <h3>اجمعي كثيرًا، ثم افرزي بقسوة</h3>
+      <p class="body" style="margin-top:10px">التغذية البصرية ليست نسخًا. هي مكتبة صغيرة تجيبين منها عن أسئلة محددة: ما الشكل؟ ما الخامة؟ ما الضوء؟</p>
+      <div class="dec">
+        <div><b>اجمعي</b><span>٣٠ إلى ٥٠ صورة من مصادر مختلفة، بدون حكم في هذه المرحلة.</span></div>
+        <div><b>افرزي</b><span>احذفي كل ما لا يخدم كلمات الإحساس الثلاث. يبقى ١٠ إلى ١٥ مرجعًا.</span></div>
+        <div><b>حلّلي</b><span>لكل مرجع: ماذا آخذ منه؟ وماذا أغيّر؟</span></div>
+      </div>
+      <div class="dec" style="margin-top:6px">
+        <div><b>في قُطنة</b><span><b>ما أُخذ</b> من هذا المرجع: كتل لونية بدل الباترن الكامل، وحواف ذهبية، وشريط إغلاق بزر، وفتحة أمامية لسحب العود. <b>ما تغيّر:</b> الشكل من غيمة إلى زهرة بخمس بتلات، وأُزيلت الفواصل الداخلية.</span></div>
+      </div>
+      <div class="take"><b>خلاصة للتطبيق</b>لا تحفظي مرجعًا بدون جملة تشرح لماذا حفظتِه. المرجع بلا سبب يتحول إلى نسخ.</div>
+    </div>
+  </div>
+
+
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>محاكاة: البحث في المنصات وبناء لوحة الإلهام <span>محاكاة تعليمية تُشغَّل خطوة بخطوة</span></summary><div class="in">
+<div class="v3 simblk" data-sim3="2"><div class="simhd">محاكاة: البحث في المنصات وبناء لوحة الإلهام</div><div class="lay3"><div class="txt3">
+  <span class="tag smx">محاكاة تعليمية</span><div class="kick">البحث في المنصات</div>
+  <div class="stitle" id="rs-t"></div>
+  <div class="card4" id="rs-card"></div>
+  <div class="slist" id="rs-list"></div>
+  <p class="cap">نتائج البحث في المحاكاة بطاقات توضيحية من أصول قُطنة، وليست لقطات من المواقع الحقيقية.</p>
+</div><div class="vis3"><div class="sim" id="rs"><div class="sim-bar"><span class="app">Browser</span><span>محاكاة بحث</span></div><div class="sim-body"><div class="sim-stage" id="rs-stage"></div></div><div class="sim-ctrl"></div></div></div></div></div>
+</div></details>
+  <div class="sub">
+    <h4>من أين أجمع التغذية البصرية؟</h4>
+    <div class="srcs" id="srcs"></div>
+  </div>
+  <div class="sub">
+    <h4>كلمات بحث تعطي نتائج أفضل</h4>
+    <p class="body" style="margin-top:-4px">ابحثي بالعربي والإنجليزي معًا، وصِفي ما تريدين رؤيته لا اسم المنتج فقط. هذه كلمات قُطنة كمثال:</p>
+    <div class="kwg" id="kwg" style="margin-top:14px"></div>
+  </div>
+</div>
+
+<div class="optblk">
+  <div class="stage">
+    <div class="vis">
+      <div class="mb" id="mb">
+        <div style="grid-column:span 2;grid-row:span 2"><img class="zoomable" src="assets/cloud_reference.webp" alt="مرجع الأسلوب: صندوق الغيمة"><span class="lab">الشكل والأسلوب</span></div>
+        <div class="words" style="grid-column:span 2"><span>ناعم</span><span>·</span><span>نقي</span><span>·</span><span>طبيعي</span><span>·</span><span>يبقى</span></div>
+        <div class="slot" style="grid-column:span 2;grid-row:span 2"><div><b>صورة ملمس</b>قطن عن قرب، ورق مطفي، أو قماش ناعم</div></div>
+        <div class="sw" style="grid-column:span 2"><i style="background:#F5EEE5"></i><i style="background:#783B50"></i><i style="background:#D9A6A8"></i><i style="background:#A9BBC0"></i><i style="background:#F0CE83"></i></div>
+        <div class="pt1" style="grid-column:span 1"></div>
+        <div class="type" style="grid-column:span 1">قُطنة</div>
+        <div class="slot" style="grid-column:span 2"><div><b>الضوء والمكان</b>رف حمام، ضوء صباحي، ظل ناعم</div></div>
+        <div class="pt2" style="grid-column:span 2"></div>
+        <div class="slot" style="grid-column:span 2"><div><b>مرجع منافس</b>عبوة تعجبك ولماذا</div></div>
+      </div>
+      <p class="cap"><span class="bd edu">مثال تعليمي</span> قالب مود بورد بُني لهذا العرض: الألوان والخط والباترن من الهوية النهائية، ومرجع الشكل حقيقي من المشروع، والمربعات المنقطة أماكن تملئينها في مشروعك.</p>
+      <div class="review"><b>المود بورد الأصلي للمشروع</b><span>غير موجود في ملفات الموقع الحالية. إذا كانت عندكِ لوحة مزاج من بداية المشروع، تُضاف هنا مكان المثال التعليمي.</span></div>
+    </div>
+    <div class="txt">
+      <span class="k">٤ · المود بورد</span>
+      <h3>لوحة واحدة تجيب: كيف سيبدو ويُحَس؟</h3>
+      <ol class="num-list" style="margin-top:16px">
+        <li><div><b>ابدئي بالكلمات.</b> ثلاث إلى خمس كلمات إحساس من البريف، وضعيها في اللوحة نفسها.</div></li>
+        <li><div><b>قسّمي المساحة.</b> مرجع رئيسي كبير، ثم الملمس، والضوء، واللون، والخط، والمنافس.</div></li>
+        <li><div><b>استخرجي الألوان</b> من الصور نفسها (Adobe Color › Extract Theme) بدل اختيارها من الذاكرة.</div></li>
+        <li><div><b>ضعي عينة خط</b> بالاسم الحقيقي للعلامة، لا بنص عشوائي.</div></li>
+        <li><div><b>اختبري اللوحة:</b> اعرضيها على شخص واسأليه عن ثلاث كلمات. إن طابقت كلماتك فاللوحة ناجحة.</div></li>
+      </ol>
+      <div class="sub" style="margin-top:22px">
+        <h4>بناؤها في Canva</h4>
+        <ol class="num-list">
+          <li><div>ابحثي في الصفحة الرئيسية عن <b>Mood Board</b> واختاري قالبًا، أو أنشئي تصميمًا بمقاس مخصص.</div></li>
+          <li><div>ارفعي صورك من <b>Uploads</b> واسحبيها إلى الإطارات (Frames) لتُقص تلقائيًا.</div></li>
+          <li><div>أضيفي مربعات الألوان والنص، وصدّري اللوحة <span class="en">PNG</span> أو <span class="en">PDF</span>.</div></li>
+        </ol>
+      </div>
+      
+    </div>
+  </div>
+</div>
+</div></details>
+</div>
+</section>
+
+<!-- ===================== الهوية ===================== -->
+<section class="ch tone-ivory" id="identity" data-nav="الهوية">
+<div class="ch-head">
+  <div><span class="kick">الشعار · الألوان · الخط · الباترن · الأيقونات</span><h2>الهوية البصرية</h2></div>
+  <p>شعار، وخمسة ألوان، وخط واحد، ونمط، وست أيقونات. نظام صغير يكفي لكل التطبيقات، وكل عنصر فيه بُني في Illustrator.</p>
+</div>
+
+<div class="blk" data-n="c5a">
+  <div class="stage">
+    <div class="vis">
+      <figure class="fig" style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:5% 4%"><svg id="lgView" viewBox="190 430 650 300" style="width:100%;display:block;direction:ltr"></svg></figure>
+      <div class="layers" id="lgLayers"></div>
+      <p class="cap">افتحي طبقات الشعار الأصلي واحدة واحدة لتري كيف يتكون.</p>
+    </div>
+    <div class="txt">
+      <span class="k">الشعار</span>
+      <h3>زهرة داخل الكلمة</h3>
+      <div class="dec">
+        <div><b>القرار</b><span>كُتب الاسم بحروف عربية ناعمة الانحناءات، ودُمجت زهرة القطن داخل التاء المربوطة لتصبح جزءًا من الكلمة.</span></div>
+        <div><b>النقاط</b><span>النقاط المعيّنة الخمس توازن التكوين وتمنحه إيقاعًا.</span></div>
+        <div><b>القواعد</b><span>مساحة آمنة لا تقل عن ارتفاع نقطة الشعار (x)، وأصغر مقاس ٢٥ مم في الطباعة و١٢٠ بكسل على الشاشة.</span></div>
+        <div><b>التطور</b><span>كانت في الشعار ورقة شجر، ثم استُبدلت بلوزة قطن. وتغيّرت ألوانه من لوحة خضراء (٨ نوفمبر) إلى اللوحة التوتية المعتمدة (١٥ نوفمبر).</span></div>
+      </div>
+      <div class="take"><b>خلاصة للتطبيق</b>ادمجي الرمز في الحرف بدل وضعه بجانبه، ثم اختبري الشعار بلون واحد وبأصغر مقاس قبل اعتماده.</div>
+    </div>
+  </div>
+  <div class="thumbs">
+    <figure><img class="zoomable" src="assets/shot_ai_logo_anchors.webp" alt="الشعار محددًا بأداة Direct Selection في Illustrator" style="object-fit:cover;object-position:center"><figcaption><span class="bd shot">لقطة حقيقية</span> نقاط الارتكاز بأداة Direct Selection.</figcaption></figure>
+    <figure><img class="zoomable" src="assets/shot_ai_logo_outline.webp" alt="الشعار في وضع Outline"><figcaption><span class="bd shot">لقطة حقيقية</span> View › Outline <span class="en">(Ctrl+Y)</span>: الهيكل فقط.</figcaption></figure>
+    <figure><img class="zoomable" src="assets/logo_green.webp" alt="نسخة الشعار الخضراء" style="object-fit:contain;background:#F8F7F0;padding:10px"><figcaption>٨ نوفمبر · لوحة ألوان نبات القطن</figcaption></figure>
+    <figure><img src="assets/logo.svg" alt="الشعار المعتمد" style="object-fit:contain;background:var(--ivory);padding:12% 8%"><figcaption>١٥ نوفمبر · الشعار المعتمد</figcaption></figure>
+  </div>
+
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>محاكاة: كيف رُسم الشعار في Illustrator <span>محاكاة تعليمية تُشغَّل خطوة بخطوة</span></summary><div class="in">
+<div class="v3 simblk" data-sim3="4"><div class="simhd">محاكاة: كيف رُسم الشعار في Illustrator</div><div class="lay3"><div class="txt3">
+  <span class="tag smx">محاكاة تعليمية</span><div class="kick">بناء الشعار في Illustrator</div>
+  <div class="stitle" id="lg-t"></div>
+  <div class="card4" id="lg-card"></div>
+  <div class="slist" id="lg-list"></div>
+  <p class="cap">البداية مسارات خط Readex Pro الحقيقية، والرسم بالـ Pen يتبع نقاط الشعار المعتمد نفسه. ترتيب الخطوات يشرح المنهج، وليس تسجيلًا لجلسة التصميم.</p>
+</div><div class="vis3"><div class="sim" id="lg"><div class="sim-bar"><span class="app">Ai</span><span data-m="File">File</span><span data-m="Edit">Edit</span><span data-m="Object">Object</span><span data-m="Type">Type</span><span data-m="Select">Select</span><span data-m="Window">Window</span></div><div class="sim-body"><div class="sim-tools"><b data-t="V">V</b><b data-t="A">A</b><b data-t="P">✒<i>P</i></b><b data-t="T">T</b><b data-t="SM">⊕<i>⇧M</i></b></div><div class="sim-stage" id="lg-stage"><div class="ab" style="inset:14px"><svg id="artSvg" viewBox="0 0 1600 900" style="width:100%;height:100%;display:block"></svg></div></div><div class="sim-panel" id="lg-panel"></div></div><div class="sim-ctrl"></div></div></div></div></div>
+</div></details>
+</div>
+
+<div class="blk" data-n="c5c">
+  <div style="display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:18px">
+    <div><span class="k">الألوان والخط</span><h3>خمسة ألوان بنسب محددة، وخط واحد</h3></div>
+    <div class="seg"><button id="mRGB" aria-pressed="true">RGB · للشاشة</button><button id="mCMYK" aria-pressed="false">CMYK · للطباعة</button></div>
+  </div>
+  <div class="pal" id="pal"></div>
+  <div class="stage even" style="margin-top:28px">
+    <div>
+      <div class="dec" style="margin-top:0">
+        <div><b>القرار</b><span>لكل لون دور ونسبة في الدليل: العاجي أساس بنسبة ٥٥٪، والتوتي الداكن للون الرئيسي ٢٠٪، والوردي ثانوي ١٥٪، والأزرق الضبابي مساعد ٧٪، والأصفر للإبراز ٣٪.</span></div>
+        <div><b>الخط</b><span><span class="en">Readex Pro</span> بأربعة أوزان، ومجاني من <a href="https://fonts.google.com/specimen/Readex+Pro" target="_blank" rel="noopener">Google Fonts</a>.</span></div>
+        <div><b>التنفيذ</b><span>قيم RGB للشاشة وCMYK للطباعة من دليل الهوية. جرّبي اللون المطبوع ببروفة قبل الإنتاج.</span></div>
+      </div>
+      
+    </div>
+    <div id="typeRow"></div>
+  </div>
+
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>محاكاة: إنشاء ألوان الهوية في Swatches <span>محاكاة تعليمية تُشغَّل خطوة بخطوة</span></summary><div class="in">
+<div class="v3 simblk" data-sim3="5"><div class="simhd">محاكاة: إنشاء ألوان الهوية في Swatches</div><div class="lay3"><div class="txt3">
+  <span class="tag smx">محاكاة · قيم الدليل الأصلية</span><div class="kick">Swatches</div>
+  <div class="stitle" id="sw-t"></div>
+  <div class="card4" id="sw-card"></div>
+  <div class="slist" id="sw-list"></div>
+</div><div class="vis3"><div class="sim" id="sw"><div class="sim-bar"><span class="app">Ai</span><span data-m="File">File</span><span data-m="Edit">Edit</span><span data-m="Object">Object</span><span data-m="Window">Window</span></div><div class="sim-body"><div class="sim-stage" id="sw-stage"></div><div class="sim-panel" id="sw-panel"></div></div><div class="sim-ctrl"></div></div></div></div></div>
+</div></details>
+</div>
+
+<div class="blk" data-n="c5e">
+  <div class="stage rev">
+    <figure class="vis fig"><div class="shot"><img class="zoomable" src="assets/shot_ai_pattern.webp" alt="لوح الباترن في Illustrator"></div><figcaption><span class="bd shot">لقطة حقيقية</span> لوح «النمط البصري» في ملف الهوية.</figcaption></figure>
+    <div class="txt">
+      <span class="k">الباترن</span>
+      <h3>حديقة صغيرة تتكرر</h3>
+      <div class="dec">
+        <div><b>القرار</b><span>زهور قطن وسيقان وبتلات في بلاطة واحدة، بنسختين: فاتحة وداكنة. الباترن يحمل العلامة حتى حين يغيب الشعار.</span></div>
+        <div><b>التنفيذ</b><span><b>Object › Pattern › Make</b> في Illustrator لبناء البلاطة، ثم يُضبط حجمها ليطابق حجم الزهرة على المنتج.</span></div>
+        <div><b>الاستخدام</b><span>توزيع النسختين على أسطح العبوة مشروح في المرحلة التالية.</span></div>
+      </div>
+      <p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="dl" data-file="Qutna_Pattern_Light_Tile.svg">بلاطة Light</button><button class="dl" data-file="Qutna_Pattern_Dark_Tile.svg">بلاطة Dark</button></p>
+      
+    </div>
+  </div>
+
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>محاكاة: صناعة بلاطة الباترن <span>محاكاة تعليمية تُشغَّل خطوة بخطوة</span></summary><div class="in">
+<div class="v3 simblk" data-sim3="5"><div class="simhd">محاكاة: صناعة بلاطة الباترن</div><div class="lay3"><div class="txt3">
+  <span class="tag smx">محاكاة · بلاطة النمط الأصلية</span><div class="kick">Pattern Tile</div>
+  <div class="stitle" id="pt-t"></div>
+  <div class="card4" id="pt-card"></div>
+  <div class="slist" id="pt-list"></div>
+  <div class="ctrls"><button class="dl" data-file="Qutna_Pattern_Dark_Tile.svg">بلاطة Dark</button><button class="dl" data-file="Qutna_Pattern_Light_Tile.svg">بلاطة Light</button></div>
+</div><div class="vis3"><div class="sim" id="pt"><div class="sim-bar"><span class="app">Ai</span><span data-m="Edit">Edit</span><span data-m="Object">Object</span><span data-m="Window">Window</span></div><div class="sim-body"><div class="sim-tools"><b data-t="V">V</b><b data-t="M">▭<i>M</i></b></div><div class="sim-stage" id="pt-stage"></div><div class="sim-panel" id="pt-panel"></div></div><div class="sim-ctrl"></div></div></div></div></div>
+</div></details>
+</div>
+
+<div class="blk" data-n="c5f">
+  <div class="stage">
+    <div class="vis" style="display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px">
+      <div id="icBig" style="position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;aspect-ratio:1;background-image:linear-gradient(#0000000a 1px,transparent 1px),linear-gradient(90deg,#0000000a 1px,transparent 1px);background-size:10% 10%"></div>
+      <div id="icons" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-content:start"></div>
+    </div>
+    <div class="txt">
+      <span class="k">الأيقونات</span>
+      <h3>خط واحد بسماكة واحدة</h3>
+      <div class="dec">
+        <div><b>القرار</b><span>ست أيقونات على شبكة واحدة، بلون التوتي الداكن ولمسة لون ثانٍ عند الحاجة.</span></div>
+        <div><b>التنفيذ</b><span>لوحة Stroke: <span class="en">Round Cap · Round Join</span>، وعند التسليم <span class="en">Object › Expand</span>.</span></div>
+      </div>
+      <div class="st-ctrl" style="margin-top:16px"><button class="pri" id="icDraw">ارسمي الأيقونة</button><button id="icNext">التالية</button></div>
+      <p class="cap"><span class="bd rec">مسارات أصلية</span> الرسم المتحرك يتتبع المسار الحقيقي لكل أيقونة.</p>
+      
+    </div>
+  </div>
+</div>
+
+<div class="blk" data-n="c5g">
+  <span class="k">دليل الهوية</span>
+  <h3 style="margin-bottom:16px">الدليل الذي يجمع النظام</h3>
+  <div class="stage" style="align-items:start">
+    <div id="guideStrip" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px"></div>
+    <figure class="fig"><div class="shot"><img class="zoomable" src="assets/shot_ai_artboards.webp" alt="ملف الهوية في Illustrator بألواح العمل"></div><figcaption><span class="bd shot">لقطة حقيقية</span> ملف الهوية في Illustrator: كل صفحة من الدليل لوح عمل (Artboard).</figcaption></figure>
+  </div>
+</div>
+</section>
+
+<!-- ===================== العبوة ===================== -->
+<section class="ch" id="pack" data-nav="العبوة">
+<div class="ch-head">
+  <div><span class="kick">النتيجة · الداي لاين · تطبيق الباترن</span><h2>العبوة</h2></div>
+  <p>صندوق ورقي بشكل زهرة القطن يبقى على الرف، وكيس خفيف لإعادة التعبئة. النتيجة أولًا، ثم كيف تتحول إلى قالب يُقص ويُطوى، ثم أين يوضع كل باترن.</p>
+</div>
+
+<div class="blk" data-n="c1d">
+  <div class="stage">
+    <div class="vis g2" style="align-items:end">
+      <figure class="fig"><img class="zoomable" src="assets/final_open.webp" alt="العبوة مفتوحة"><figcaption>العبوة مفتوحة</figcaption></figure>
+      <figure class="fig"><img class="zoomable" src="assets/final_pouch.webp" alt="كيس إعادة التعبئة" style="max-height:60vh"><figcaption>كيس إعادة التعبئة</figcaption></figure>
+    </div>
+    <div class="txt">
+      <span class="k">النتيجة النهائية</span>
+      <h3>عبوة واحدة، وتعبئات كثيرة</h3>
+      <ol class="num-list" style="margin-top:16px">
+        <li><div><b>احتفظي بها:</b> صندوق ورقي بشكل زهرة القطن، يبقى على الرف ويُستخدم كمنظّم للأعواد.</div></li>
+        <li><div><b>أعيدي التعبئة:</b> كيس خفيف يحمل الدفعة التالية من الأعواد.</div></li>
+        <li><div><b>كرّري:</b> صندوق واحد مع تعبئات كثيرة يعني تغليفًا أقل يُرمى.</div></li>
+      </ol>
+      <p class="cap" style="margin-top:12px">من صفحة التغليف في ملف دراسة الحالة (<span class="en">Keep · Refill · Repeat</span>).</p>
+      <div class="dec">
+        <div><b>القرار</b><span>شكل الصندوق هو زهرة الشعار نفسها، فيرتبط بالقطن وبالهوية مباشرة. كيف وصل إلى هذا الشكل مشروح في «التطوير».</span></div>
+      </div>
+      <div class="take"><b>خلاصة للتطبيق</b>صمّمي العبوة لما بعد الشراء: أين ستوضع؟ كم مرة ستُفتح؟ ماذا يحدث لها عندما ينتهي المنتج؟</div>
+    </div>
+  </div>
+</div>
+
+<div class="blk" data-n="c6c">
+  <div class="stage">
+    <div class="vis">
+      <div id="dv"><div id="dvIn"></div></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px">
+        <div class="layers" id="dvLayers" style="margin-top:0"></div>
+        <div class="st-ctrl"><button id="dvIn1" aria-label="تكبير">+</button><button id="dvOut1" aria-label="تصغير">−</button><button id="dvFit">ملاءمة</button></div>
+      </div>
+    </div>
+    <div class="txt">
+      <span class="k">الداي لاين</span>
+      <h3>من شكل جميل إلى قطع مسطحة</h3>
+      <div class="notice"><b>مثال تعليمي للأبعاد والتجميع</b><span>وليس ملف إنتاج نهائيًا. الأبعاد تقديرية للشرح، وتحتاج نموذجًا ورقيًا واختبار مطبعة قبل أي تصنيع.</span></div>
+      <div class="hs-info" id="hotInfo" style="margin-top:10px">اضغطي رقمًا على القالب لمعرفة وظيفة القطعة.</div>
+      <div class="dec">
+        <div><b>القرار</b><span>القياس يبدأ من المنتج نفسه: طول العود وعدد الأعواد يحددان ارتفاع الصندوق وبصمته.</span></div>
+        <div><b>الأدوات</b><span>Claude لحساب الأبعاد وبناء القالب، وIllustrator لملف القص بطبقات منفصلة.</span></div>
+      </div>
+      <details class="more opt" style="margin-top:14px"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>الأبعاد التقديرية <span>أرقام للشرح، وليست مواصفات تصنيع</span></summary><div class="in"><div class="dec">
+        <div><b>المنتج يحدد</b><span>١٠٠ عود بطول ٧٠ مم ← ارتفاع داخلي ٧٢ مم (٧٠ + ٢ خلوص)، والصندوق المغلق ٧٤ مم.</span></div>
+        <div><b>البصمة</b><span>٩٤ مم بين أطراف البتلات، ويتسع لنحو ١١٢ عودًا.</span></div>
+        <div><b>اختبار</b><span>الخلوص بين حافة الغطاء والجسم رُفع من ٠٫٦ إلى ١٫٢ مم بعد ظهور تصادم في اختبار فتح الغطاء رقميًا.</span></div>
+        <div><b>الطباعة</b><span>نزف ٣ مم خارج القص، ومساحة آمنة ٣ مم داخله، ولسان لصق ١٢ مم في الخلف.</span></div>
+        
+      </div>
+      </div></details>
+      
+    </div>
+  </div>
+
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>محاكاة: رسم الزهرة بالمليمتر في Illustrator <span>محاكاة تعليمية تُشغَّل خطوة بخطوة</span></summary><div class="in">
+<div class="v3 simblk" data-sim3="6"><div class="simhd">محاكاة: رسم الزهرة بالمليمتر في Illustrator</div><div class="lay3"><div class="txt3">
+  <span class="tag smx">محاكاة · أرقام تقديرية للشرح</span><div class="kick">رسم الشكل بالملليمتر</div>
+  <div class="stitle" id="gm-t"></div>
+  <div class="card4" id="gm-card"></div>
+  <div class="slist" id="gm-list"></div>
+</div><div class="vis3"><div class="sim" id="gm"><div class="sim-bar"><span class="app">Ai</span><span data-m="Edit">Edit</span><span data-m="Object">Object</span><span data-m="Effect">Effect</span><span data-m="View">View</span></div><div class="sim-body"><div class="sim-tools"><b data-t="V">V</b><b data-t="L">◯<i>L</i></b><b data-t="R">↻<i>R</i></b><b data-t="SM">⊕<i>⇧M</i></b><b data-t="A">A</b></div><div class="sim-stage" id="gm-stage"><div class="ab" style="inset:14px"><svg id="geoArt" viewBox="-70 -70 140 140" style="width:100%;height:100%;display:block"></svg></div></div></div><div class="sim-ctrl"></div></div></div></div></div>
+</div></details>
+  <details class="more opt">
+    <summary><span class="ot">تفاصيل تعليمية اختيارية</span>كيف بُنيت الزهرة بالمليمتر؟ (أرقام تقديرية) <span>خطوات الهندسة، والأبعاد، وأول ملف في Illustrator</span></summary>
+    <div class="in">
+      <div class="stage">
+        <div class="stepper" id="geo"><div class="st-stage"><svg viewBox="-70 -72 140 144" id="geoSvg" style="direction:ltr"></svg></div><div class="st-ctrl"></div></div>
+        <div><div class="st-text" id="geoText"></div><p class="cap" style="margin-top:14px"><span class="bd edu">أرقام تقديرية</span> للشرح، وليست للتصنيع.</p></div>
+      </div>
+      <div class="stage even" style="margin-top:28px">
+        <figure class="fig" style="background:#fff;border:1px solid var(--line);border-radius:10px"><svg id="dimSvg" viewBox="0 0 800 520" style="width:100%;display:block;direction:ltr"></svg></figure>
+        <figure class="fig"><div class="shot"><img class="zoomable" src="assets/shot_ai_dieline_draft.webp" alt="ملف الداي لاين الأول في Illustrator"></div><figcaption><span class="bd shot">لقطة حقيقية</span> أول ملف داي لاين في Illustrator.</figcaption></figure>
+      </div>
+    </div>
+  </details>
+</div>
+
+<div class="blk" data-n="c6e">
+  <div class="stage rev">
+    <div class="vis"><div id="fold"><span id="foldStage">مسطّح</span><span id="foldMsg">جارٍ التحميل…</span></div></div>
+    <div class="txt">
+      <span class="k">التجميع</span>
+      <h3>القطع نفسها تلتف على الزهرة</h3>
+      <ol class="num-list" style="margin-top:14px;font-size:.95em"><li>الأرضية.</li><li>الجدار حول الأرضية، ولسان اللصق في الخلف.</li><li>شريط القاعدة.</li><li>حافة الغطاء ولوحته وبطانته.</li><li>شريط الإغلاق والزر.</li></ol>
+      <div class="st-ctrl" style="margin-top:16px"><button class="pri" id="foldPlay">تشغيل الطي</button><button id="foldOpen">فتح الغطاء</button></div>
+      <input type="range" id="foldT" min="0" max="1000" value="0" style="width:100%;margin-top:12px;accent-color:var(--berry)" aria-label="مرحلة الطي">
+      <p class="cap"><span class="bd edu">محاكاة ثلاثية الأبعاد</span> مبنية من القالب نفسه؛ سماكة الكرتون والألسنة غير ممثلة.</p>
+    </div>
+  </div>
+</div>
+
+<div class="blk" data-n="c6a">
+  <div class="stage">
+    <figure class="vis fig hs" id="surfFig" style="max-width:min(640px,100%)"><img src="assets/final_open.webp" alt="العبوة مفتوحة مع مواضع الأسطح"></figure>
+    <div class="txt">
+      <span class="k">تطبيق الباترن</span>
+      <h3>أربعة أسطح، ولكل سطح معالجته</h3>
+      <div class="anat" id="surfList" style="margin-top:14px">
+        <div><b><i style="background:#73304C"></i>الخارج</b><span><b>Pattern Dark</b> على كل الأسطح الخارجية: الجدران الجانبية، وحافة الغطاء، والقاعدة، والشريط.</span></div>
+        <div><b><i style="background:#F7F1E6;border:1px solid #ccc"></i>داخل الغطاء</b><span><b>Pattern Light</b> في الجزء الداخلي من الغطاء العلوي فقط.</span></div>
+        <div><b><i style="background:#F5EEE5;border:1px solid #ccc"></i>داخل القاعدة</b><span>كريمي سادة، بدون باترن.</span></div>
+        <div><b><i style="background:#F0CE83"></i>أعلى الغطاء</b><span>التصميم المعتمد: الشعار، ورسمة القطن، والموجات الملونة.</span></div>
+      </div>
+      <p class="cap" style="margin-top:10px">التوزيع مأخوذ من صور المنتج النهائي. اضغطي الأرقام على الصورة.</p>
+      
+    </div>
+  </div>
+  <div class="sub stage" id="fixWrap">
+    <div id="fixView">
+      <div class="ba" id="baFix" style="--ar:2300/1801;--arn:1.277"><div><img src="assets/die_art.webp" alt="النسخة الأولى"></div><div class="clip"><img src="assets/dlA_crop.webp" alt="القالب المصحح"></div><div class="handle" tabindex="0" role="slider" aria-label="فاصل المقارنة" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></div><span class="t" style="left:12px">بعد التصحيح</span><span class="t" style="right:12px">النسخة الأولى</span></div>
+      <img id="fxOut" src="assets/dlA.webp" alt="الوجه الخارجي للقالب" style="display:none;background:#fff;border-radius:8px" class="zoomable">
+      <img id="fxIn" src="assets/dlB.webp" alt="الوجه الداخلي للقالب" style="display:none;background:#fff;border-radius:8px" class="zoomable">
+    </div>
+    <div>
+      <span class="k">على القالب</span>
+      <h4 style="font-size:20px;font-weight:500">تصحيح توزيع الباترن على الداي لاين</h4>
+      <p class="body" style="margin-top:8px">النسخة الأولى لم تفصل بين الوجهين. بعد التصحيح: الخارج كله Pattern Dark، والداخل Pattern Light على بطانة الغطاء فقط.</p>
+      <div class="seg" style="margin-top:12px" id="fixTabs"><button data-fx="cmp" aria-pressed="true">قبل / بعد</button><button data-fx="out" aria-pressed="false">الوجه الخارجي</button><button data-fx="in" aria-pressed="false">الوجه الداخلي</button></div>
+      <p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="dl" data-file="Qutna_FlowerBox_Dieline_DRAFT.pdf">PDF</button><button class="dl" data-file="Qutna_Dieline_Outside_DRAFT.svg">الخارجي SVG</button><button class="dl" data-file="Qutna_Dieline_Inside_DRAFT.svg">الداخلي SVG</button></p>
+      <p class="cap"><span class="bd edu">مثال تعليمي</span> رسمة القطن الخطية على الغطاء ليست ملفًا متجهيًا في المشروع، فاستُخدمت مكانها أيقونة زهرة القطن من الدليل.</p>
+    </div>
+  </div>
+</div>
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>محاكاة: رسم قطع القالب وتطبيق الباترن المصحح <span>محاكاة تعليمية تُشغَّل خطوة بخطوة</span></summary><div class="in">
+<div class="v3 simblk" data-sim3="6"><div class="simhd">محاكاة: رسم قطع القالب وتطبيق الباترن المصحح</div><div class="lay3"><div class="txt3">
+  <span class="tag smx">محاكاة · القالب المصحح (مثال تعليمي)</span><div class="kick">رسم القطع</div>
+  <div class="stitle" id="pc-t"></div>
+  <div class="card4" id="pc-card"></div>
+  <div class="slist" id="pc-list"></div>
+</div><div class="vis3"><div class="sim" id="pc"><div class="sim-bar"><span class="app">Ai</span><span data-m="Object">Object</span><span data-m="Window">Window</span></div><div class="sim-body"><div class="sim-tools"><b data-t="P">✒<i>P</i></b><b data-t="A">A</b></div><div class="sim-stage" id="pc-stage"><div class="ab" id="pcAb" style="inset:12px"></div></div></div><div class="sim-ctrl"></div></div></div></div></div>
+</div></details>
+
+</section>
+
+<!-- ===================== التطوير ===================== -->
+<section class="ch tone-sand" id="dev" data-nav="التطوير">
+<div class="ch-head">
+  <div><span class="kick">تطور الشكل · من رندر إلى صورة واقعية · العناصر</span><h2>التطوير والتنفيذ</h2></div>
+  <p>كيف وصلت العبوة إلى شكلها، وكيف تحولت إلى صور واقعية. كل أداة تظهر هنا في المرحلة التي استُخدمت فيها فعلًا، مع البرومت الحقيقي ونتيجته.</p>
+</div>
+
+<div class="blk" data-n="c4b">
+  <span class="k">١ · تطور الشكل</span>
+  <h3 style="margin-bottom:18px">ست محطات حقيقية قبل الشكل النهائي</h3>
+  <div id="evo" class="stage">
+    <figure class="fig" id="evoMain" style="background:#fff;border-radius:12px;padding:16px;height:min(64vh,600px);min-height:300px;display:grid;place-items:center"></figure>
+    <div class="txt"><span class="k" id="evoK"></span><h3 id="evoT"></h3><p class="body" id="evoD" style="margin-top:10px"></p><p class="cap" id="evoS"></p>
+      <div class="st-ctrl" style="margin-top:16px"><button id="evoPrev">→ السابق</button><button id="evoNext" class="pri">التالي ←</button><div class="st-dots" id="evoDots"></div></div>
+      <div class="take"><b>خلاصة للتطبيق</b>احفظي كل محطة بتاريخها ومصدرها. القرار النهائي يصبح مقنعًا حين تُرى البدائل التي سبقته.</div>
+    </div>
+  </div>
+
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>رسم توضيحي: من الفكرة إلى السكتش <span>محاكاة تعليمية تُشغَّل خطوة بخطوة</span></summary><div class="in">
+<div class="v3 simblk" data-sim3="6"><div class="simhd">رسم توضيحي: من الفكرة إلى السكتش</div><div class="lay3"><div class="txt3">
+  <span class="tag smx">رسم توضيحي للمنهج</span><div class="kick">من الفكرة إلى السكتش</div>
+  <div class="stitle" id="sk-t"></div>
+  <div class="card4" id="sk-card"></div>
+  <div class="slist" id="sk-list"></div>
+  <p class="cap">المفاهيم الثلاثة من مسار المشروع الحقيقي. السكتشات نفسها رسم توضيحي للعرض.</p>
+</div><div class="vis3"><div class="sim" id="sk"><div class="sim-bar"><span class="app">Sketch</span><span>ورقة ورصاص</span></div><div class="sim-body"><div class="sim-stage" id="sk-stage" style="background:#f3ede3"><svg id="skSvg" viewBox="0 0 1200 700" style="position:absolute;inset:0;width:100%;height:100%"></svg></div></div><div class="sim-ctrl"></div></div></div></div></div>
+</div></details>
+  <details class="more opt">
+    <summary><span class="ot">تفاصيل تعليمية اختيارية</span>لماذا الزهرة؟ مقارنة البدائل <span>جدول تعليمي يقيس البدائل بأسئلة البريف</span></summary>
+    <div class="in">
+      <table>
+        <thead><tr><th>السؤال</th><th>درج وأسطوانة</th><th>غيمة</th><th>زهرة</th></tr></thead>
+        <tbody>
+          <tr><td><b>هل يرتبط الشكل بالقطن؟</b></td><td>لا</td><td>جزئيًا</td><td>نعم، مباشرة</td></tr>
+          <tr><td><b>هل تستحق البقاء على الرف؟</b></td><td>مألوفة</td><td>نعم</td><td>نعم</td></tr>
+          <tr><td><b>هل يتسق مع الشعار؟</b></td><td>لا</td><td>جزئيًا</td><td>زهرة الشعار نفسها</td></tr>
+          <tr><td><b>هل يُنفّذ بالكرتون؟</b></td><td>بسهولة</td><td>بانحناءات</td><td>بانحناءات محسوبة</td></tr>
+        </tbody>
+      </table>
+      <p class="cap" style="margin-top:12px"><span class="bd edu">جدول تعليمي</span> لتنظيم المقارنة. قرار الزهرة اتخذته المصممة أثناء المشروع.</p>
+    </div>
+  </details>
+  <details class="more opt" style="border-top:0">
+    <summary><span class="ot">تفاصيل تعليمية اختيارية</span>السكتش: من الفكرة إلى العبوة والشعار <span>أمثلة تعليمية مرسومة لهذا العرض، خطوة بخطوة</span></summary>
+    <div class="in">
+      <div class="review" style="margin:0 0 22px"><b>سكتشات المشروع الأصلية</b><span>غير موجودة في ملفات الموقع الحالية. تُضاف هنا عند توفرها، والأمثلة التالية تعليمية وليست منها.</span></div>
+      <div class="stage">
+        <div class="stepper" id="skP"><div class="st-stage"><svg viewBox="0 0 1200 760" id="skPSvg"></svg></div><div class="st-ctrl"></div></div>
+        <div><span class="k">سكتش تعليمي · العبوة</span><h4 style="font-size:20px;font-weight:500">من لوزة القطن إلى صندوق</h4><p class="cap"><span class="bd edu">مثال تعليمي</span></p><div class="st-text" id="skPText" style="margin-top:12px"></div></div>
+      </div>
+      <div class="stage" style="margin-top:34px">
+        <div class="stepper" id="skL"><div class="st-stage"><svg viewBox="0 0 1200 620" id="skLSvg"></svg></div><div class="st-ctrl"></div></div>
+        <div><span class="k">سكتش تعليمي · الشعار</span><h4 style="font-size:20px;font-weight:500">من الكلمة إلى العلامة</h4><p class="cap"><span class="bd edu">مثال تعليمي</span> ليس توثيقًا لخطوات رسم الشعار الأصلية.</p><div class="st-text" id="skLText" style="margin-top:12px"></div></div>
+      </div>
+    </div>
+  </details>
+</div>
+
+<div class="blk" data-n="c3f">
+  <div class="stage">
+    <figure class="vis fig hs" id="hsFig" style="max-width:min(600px,100%)"><img src="assets/ai_open_v1.webp" alt="النتيجة الأولى مع مواضع الأخطاء" style="background:#fff;border-radius:8px"></figure>
+    <div class="txt">
+      <span class="k">٢ · من رندر إلى صورة واقعية · Magnific</span>
+      <h3>البرومت الأول، والنتيجة الأولى</h3>
+      <div class="dec">
+        <div><b>القرار</b><span>التوليد من رندر الشكل مع وصف دقيق للخامة والضوء والزاوية، بدل وصف المنتج من الصفر.</span></div>
+        <div><b>الأداة</b><span>Magnific · نموذج <span class="en">Google Nano Banana Pro</span> · ١٥ ديسمبر.</span></div>
+        <div><b>المراجعة</b><span>اضغطي الأرقام على الصورة: ثلاثة أخطاء لوحظت فعلًا عند مقارنتها بالمرجع.</span></div>
+      </div>
+      <div class="hs-info" id="hsInfo" style="margin-top:8px"></div>
+      <div class="prompt"><button class="cp">نسخ</button><span class="src">البرومت الفعلي · مع إرفاق رندر الشكل</span><pre id="pWD" style="max-height:26vh"></pre></div>
+    </div>
+  </div>
+
+
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>من سجل التنفيذ: نتيجة ضعيفة، ثم تحليل، ثم تعديل <span>إعادة عرض لخطوات حقيقية من سجل Magnific: البرومت الفعلي ونتائجه</span></summary><div class="in">
+<div class="v3 simblk" data-sim3="3"><div class="simhd">من سجل التنفيذ: نتيجة ضعيفة، ثم تحليل، ثم تعديل</div><div class="lay3"><div class="txt3">
+  <span class="tag rec">من سجل التنفيذ</span><div class="kick">مثال فعلي ٢ · نتيجة ضعيفة ← تحليل ← تعديل</div>
+  <div class="stitle" id="it-t"></div>
+  <div class="card4" id="it-card"></div>
+  <div class="slist" id="it-list"></div>
+</div><div class="vis3"><div class="sim" id="it"><div class="sim-bar"><span class="app">Magnific</span><span>Nano Banana Pro · Retouch</span></div><div class="sim-body"><div class="sim-stage" id="it-stage"></div></div><div class="sim-ctrl"></div></div></div></div></div>
+</div></details>
+  <div class="stage sub">
+    <figure class="fig" style="max-width:min(600px,100%);margin-inline:auto"><div class="ba" id="baFix1" style="--ar:1201/1400;--arn:.858"><div><img src="assets/ai_open_v1.webp" alt="قبل"></div><div class="clip"><img src="assets/ai_open_v2.webp" alt="بعد"></div><div class="handle" tabindex="0" role="slider" aria-label="فاصل المقارنة" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></div><span class="t" style="left:12px">بعد · v2</span><span class="t" style="right:12px">قبل · v1</span></div><figcaption><span class="bd rec">من سجل Magnific</span> اسحبي للمقارنة</figcaption></figure>
+    <div>
+      <span class="k">التصحيح بالتعديل الموضعي</span>
+      <h4 style="font-size:20px;font-weight:500">برومت يصف المشكلة بدقة، ويحمي الباقي</h4>
+      <p class="body" style="margin-top:8px">لم يُعَد التوليد من البداية؛ استُخدم Retouch على النتيجة الأولى، والبرومت يذكر الأخطاء فقط.</p>
+      <div class="prompt"><button class="cp">نسخ</button><span class="src">Magnific · Retouch · ١٥ ديسمبر</span><pre id="pUP" style="max-height:24vh"></pre></div>
+      
+    </div>
+  </div>
+
+  <div class="stage sub">
+    <div class="g3" style="align-items:end">
+      <figure class="fig"><img class="zoomable" src="assets/ai_closed_cg.webp" alt="رندر الشكل" style="background:#fff;border-radius:8px"><figcaption>١ · رندر الشكل</figcaption></figure>
+      <figure class="fig"><img class="zoomable" src="assets/logo.svg" alt="الشعار الأصلي" style="background:#fff;border-radius:8px;padding:24% 10%"><figcaption>٢ · الشعار الأصلي</figcaption></figure>
+      <figure class="fig"><img class="zoomable" src="assets/ai_closed_v3.webp" alt="الصورة الواقعية" style="background:#fff;border-radius:8px"><figcaption>٣ · الصورة الواقعية <span class="bd ok">معتمدة</span></figcaption></figure>
+    </div>
+    <div>
+      <span class="k">الحفاظ على الهوية</span>
+      <h4 style="font-size:20px;font-weight:500">لا تطلبي من الأداة رسم الشعار</h4>
+      <ol class="num-list" style="margin-top:12px;font-size:.95em">
+        <li><div>يُولَّد المنتج <b>بجدران سادة</b>، وفي البرومت: <span class="en" style="font-size:.9em">NO pattern, no logo, no text</span>.</div></li>
+        <li><div>يُركَّب <b>الشعار الأصلي</b> بالمنظور الصحيح من ملف Illustrator.</div></li>
+        <li><div>يُلف <b>الباترن الأصلي</b> على الجدران، ويُضبط الظل والإضاءة.</div></li>
+      </ol>
+      <div class="prompt"><button class="cp">نسخ</button><span class="src">Magnific · ١٦ ديسمبر · مع المرجع المعتمد</span><pre id="pBH" style="max-height:22vh"></pre></div>
+    </div>
+  </div>
+
+  <details class="more opt">
+    <summary><span class="ot">تفاصيل تعليمية اختيارية</span>درس البرومت بالتفصيل على أمثلة المشروع <span>العام والدقيق، مفردات المصوّر، الصور المرجعية، قواعد الهوية</span></summary>
+    <div class="in">
+      <div class="vs">
+        <div class="bad"><h4>عام</h4><pre>A nice box of cotton swabs, pink background, beautiful.</pre><ul class="list" style="font-size:.9em"><li>أي شكل للعلبة؟ أي زاوية؟</li><li>«جميل» لا تعني شيئًا للأداة.</li><li>ستخترع شعارًا ونصوصًا من عندها.</li></ul></div>
+        <div class="good"><h4>دقيق · مقتطف من برومت فعلي في المشروع</h4><pre>Premium commercial studio product photograph of ONLY the closed flower-shaped box shown on the left of the reference image, same three-quarter camera angle, same shape, same scalloped five-lobed outline…</pre><ul class="list" style="font-size:.9em"><li>الهدف والنوع: تصوير منتج تجاري.</li><li>المرجع محدد: «الصندوق في يسار الصورة المرجعية».</li><li>الشكل والزاوية مثبتان.</li></ul></div>
+      </div>
+      <h4 style="margin:30px 0 12px">مفردات تصف الصورة كما يصفها المصوّر</h4>
+      <div class="vocab">
+        <div><b>الفكرة والعنصر</b>ماذا يظهر؟ وكم عددها؟ وأين؟<code>ONLY the closed box, centered</code><code>100 bamboo cotton swabs, neat layers</code></div>
+        <div><b>الخامة</b>من أي مادة؟ وما ملمسها؟<code>matte paperboard, fine fiber texture</code><code>soft fluffy cotton tips</code></div>
+        <div><b>الإضاءة</b>من أين؟ ناعمة أم حادة؟<code>soft studio softbox from upper left</code><code>soft contact shadow</code></div>
+        <div><b>المنظور</b>من أي زاوية؟ وبأي عدسة؟<code>three-quarter view, eye level</code><code>top-down flat lay</code></div>
+        <div><b>الخلفية والتكوين</b>ما خلف المنتج؟ وكم الهامش؟<code>plain seamless light grey background</code><code>generous empty margin</code></div>
+        <div><b>الأسلوب</b>ما نوع الصورة النهائية؟<code>photorealistic commercial product photography</code><code>not a 3D render, not vector</code></div>
+      </div>
+      <div class="stage" style="margin-top:34px">
+        <div class="g2" style="align-items:start">
+          <figure class="fig"><img class="zoomable" src="assets/ai_open_cg.webp" alt="رندر الشكل" style="background:#fff;border-radius:8px"><figcaption><b style="color:var(--ink)">المرفق ١</b> رندر للشكل والزاوية</figcaption></figure>
+          <figure class="fig"><img class="zoomable" src="assets/m_box_approved.webp" alt="المرجع المعتمد" style="background:#fff;border-radius:8px"><figcaption><b style="color:var(--ink)">المرفق ٢</b> المرجع المعتمد للألوان والتفاصيل</figcaption></figure>
+        </div>
+        <div>
+          <h4 style="margin-bottom:8px">الصور المرجعية: سمّي وظيفة كل مرفق</h4>
+          <ol class="num-list" style="font-size:.95em">
+            <li><div><b>صورة واحدة واضحة لكل وظيفة.</b> لا تجمعي الشكل والألوان والشعار في مرجع مزدحم.</div></li>
+            <li><div><b>اذكري الوظيفة داخل البرومت:</b> «الصورة ١: الشكل والزاوية»، «الصورة ٢: الألوان فقط».</div></li>
+            <li><div><b>قولي ما تنسخه الأداة وما تتجاهله:</b> «انسخي الشكل، وتجاهلي الخلفية».</div></li>
+            <li><div><b>أعلى دقة متاحة.</b> المرجع الضبابي يعطي تفاصيل ضبابية.</div></li>
+          </ol>
+        </div>
+      </div>
+      <div class="stage" style="margin-top:34px">
+        <figure class="fig" style="max-width:min(560px,100%);margin-inline:auto"><div class="ba" id="baMock" style="--ar:1201/1400;--arn:.858"><div><img src="assets/ai_open_v2.webp" alt="نتيجة التوليد"></div><div class="clip"><img src="assets/m_box_approved.webp" alt="المرجع المعتمد"></div><div class="handle" tabindex="0" role="slider" aria-label="فاصل المقارنة" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></div><span class="t" style="left:12px">المرجع المعتمد</span><span class="t" style="right:12px">نتيجة التوليد</span></div><figcaption><span class="bd rec">من سجل Magnific</span> قارني النتيجة بالمرجع قبل الاعتماد.</figcaption></figure>
+        <div>
+          <h4 style="margin-bottom:8px">خمس قواعد للحفاظ على الهوية في سلسلة صور</h4>
+          <ol class="num-list" style="font-size:.95em">
+            <li><div><b>المرجع المعتمد أولًا.</b> كل صورة تبدأ من مرجع واحد اعتُمد.</div></li>
+            <li><div><b>الشعار والباترن من الملفات الأصلية.</b> يُركّبان بعد التوليد.</div></li>
+            <li><div><b>الألوان بأكواد HEX</b> داخل البرومت: <span class="en">#783B50</span>.</div></li>
+            <li><div><b>نفس الإضاءة والزاوية</b> في كل صور السلسلة.</div></li>
+            <li><div><b>قائمة فحص قبل الاعتماد:</b></div></li>
+          </ol>
+          <div class="chips"><span>الشكل والنسب</span><span>الشعار والنصوص</span><span>توزيع الباترن</span><span>الخامة</span><span>الإضاءة والظل</span><span>المنطق الفيزيائي</span><span>عدد العناصر</span><span>الأيدي والأصابع</span></div>
+        </div>
+      </div>
+      <p class="cap" style="margin-top:22px">القواعد العامة لبناء أي برومت، مع أداة لبنائه، في مرحلة <a href="#tools">الأدوات</a>.</p>
+    </div>
+  </details>
+</div>
+
+<div class="blk" data-n="c3j">
+  <div class="stage rev">
+    <figure class="vis fig"><img class="zoomable" src="assets/elements_sheet.webp" alt="ورقة العناصر المولدة في Magnific" style="border-radius:8px"><figcaption><span class="bd rec">من ملفات المشروع</span> ورقة العناصر المولّدة: ٢٩ عنصرًا</figcaption></figure>
+    <div class="txt">
+      <span class="k">٣ · العناصر المستقلة · Magnific</span>
+      <h3>كل عنصر وحده، ثم الدمج</h3>
+      <div class="dec">
+        <div><b>القرار</b><span>توليد كل عنصر على خلفية سادة بدل مشهد كامل، ليُدمج لاحقًا في Photoshop بحرية.</span></div>
+        <div><b>الثبات</b><span>ثلاث عبارات ثابتة في كل برومت: خلفية رمادية سادة، وضوء من أعلى اليسار، وهامش فارغ.</span></div>
+        <div><b>النماذج</b><span><span class="en">GPT 2.6</span> و<span class="en">Nano Banana 3</span>.</span></div>
+      </div>
+      <div class="prompt"><button class="cp">نسخ</button><span class="src" id="libSrc"></span><pre id="libP" style="max-height:20vh"></pre></div>
+      <div class="chips" id="libList" style="margin-top:10px"></div>
+      
+    </div>
+  </div>
+</div>
+<div class="blk" data-n="tg">
+<span class="k">أدوات المشروع</span><h3 style="margin-bottom:6px">كيف تُستخدم الأدوات في مشروع مشابه</h3><p class="body">شرح عام يطبَّق في أي مشروع، وليس توثيقًا لخطوات قُطنة.</p>
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>كتابة البرومت وقوالبه <span>أجزاء البرومت الثمانية، وأداة لبنائه، ومحاكاة كتابة</span></summary><div class="in">
+  <span class="k">كتابة البرومت</span>
+  <h3 style="margin-bottom:8px">أعطي الذكاء الاصطناعي وظيفة وهدفًا وقوانين</h3>
+  <p class="body" style="margin-bottom:22px">البرومت الجيد يشبه تكليف موظف جديد: من هو، وماذا تريدين، ولماذا، وما الذي لا يجوز، وكيف يسلّمك النتيجة. ثمانية أجزاء، وليس كلها مطلوبًا في كل مرة:</p>
+  <div class="parts" id="parts"></div>
+
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>محاكاة: كتابة برومت من الصفر، جزءًا جزءًا <span>محاكاة تعليمية تُشغَّل خطوة بخطوة</span></summary><div class="in">
+<div class="v3 simblk" data-sim3="3"><div class="simhd">محاكاة: كتابة برومت من الصفر، جزءًا جزءًا</div><div class="lay3"><div class="txt3">
+  <span class="tag smx">محاكاة كتابة</span><div class="kick">برومت من الصفر</div>
+  <div class="stitle" id="pw-t"></div>
+  <div class="card4" id="pw-card"></div>
+  <div class="slist" id="pw-list"></div>
+</div><div class="vis3"><div class="sim" id="pw"><div class="sim-bar"><span class="app">Prompt</span><span>سبعة أجزاء</span></div><div class="sim-body"><div class="sim-stage" id="pw-stage" style="background:#2a2a2a"></div></div><div class="sim-ctrl"></div></div></div></div></div>
+</div></details>
+  <div class="stage even sub">
+    <div class="vs" style="grid-template-columns:minmax(0,1fr)">
+      <div class="bad"><h4>بدون هيكل</h4><pre class="ar" style="direction:rtl;text-align:right;font-family:'IBM Plex Sans Arabic'">سوّ لي أفكار لعبوة أعواد قطن حلوة.</pre></div>
+      <div class="good"><h4>بالهيكل</h4><pre style="direction:rtl;text-align:right;font-family:'IBM Plex Sans Arabic';font-size:14px">أنت مصمم تغليف خبير في منتجات العناية.
+الهدف: ٥ أفكار لشكل عبوة ورقية لأعواد قطن تُعاد تعبئتها.
+السياق: علامة اسمها «قُطنة»، إحساسها ناعم ونقي وطبيعي، والجمهور يحب الاحتفاظ بالعبوة.
+القوانين: كرتون فقط، بدون بلاستيك، قابلة للقص من لوح واحد.
+المخرجات: جدول: الفكرة، وصف في سطرين، ميزة، صعوبة التنفيذ.
+قبل أن تبدأ: اسألني سؤالين إن كان شيء غير واضح.</pre></div>
+    </div>
+    <div>
+      <h4 style="margin-bottom:10px">أخطاء شائعة</h4>
+      <ol class="num-list" style="font-size:.95em">
+        <li><div><b>كل شيء في طلب واحد.</b> قسّمي: فكرة، ثم تطوير، ثم تنفيذ.</div></li>
+        <li><div><b>ذكر المطلوب ونسيان الممنوع.</b> القوانين هي ما يحمي هويتك.</div></li>
+        <li><div><b>بدون شكل للمخرجات.</b> اطلبي جدولًا أو قائمة أو مقاسًا محددًا.</div></li>
+        <li><div><b>قبول أول نتيجة.</b> اطلبي من الأداة نقد نتيجتها بقائمة فحص، ثم عدّلي.</div></li>
+        <li><div><b>برومت الصور بالعربي.</b> أدوات توليد الصور تفهم الإنجليزية أدق؛ اكتبي الفكرة بالعربي واطلبي من ChatGPT أو Claude ترجمتها إلى برومت صورة.</div></li>
+      </ol>
+      
+    </div>
+  </div>
+
+  <div class="sub" id="pb">
+    <h4 style="margin-bottom:4px">ابني برومتك</h4>
+    <p class="body" style="margin-bottom:12px">اختاري نقطة بداية، ثم عدّلي الحقول؛ البرومت يُبنى أمامك وتنسخينه بضغطة.</p>
+    <div class="pb-presets" id="pbPresets"></div>
+    <div class="pb">
+      <div class="pb-form" id="pbForm"></div>
+      <div class="pb-out">
+        <div class="prompt" style="margin-top:0"><button class="cp">نسخ</button><span class="src" id="pbSrc">البرومت</span><pre class="ar" id="pbOut"></pre></div>
+        <p style="margin-top:12px"><button class="dl" data-file="Qutna_Prompt_Templates.txt">تحميل قوالب البرومت مع أمثلة قُطنة</button></p>
+      </div>
+    </div>
+  </div>
+</div></details>
+<details class="more opt" style="border-top:0"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>استخدام المواقع <span>ChatGPT · Claude · Magnific · ElevenLabs · Canva</span></summary><div class="in">
+  <span class="k">المواقع</span>
+  <h3 style="margin-bottom:8px">كيف تستخدمين كل موقع</h3>
+  <p class="body" style="margin-bottom:10px">خطوات البداية لكل أداة استُخدمت في قُطنة، ومتى تختارينها. أسماء الأزرار قد تتغير مع تحديثات المواقع، والفكرة تبقى.</p>
+  <div id="toolGuides"></div>
+</div></details>
+<details class="more opt" style="border-top:0"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>ربط الذكاء الاصطناعي بالمواقع <span>الموصلات: Canva وMagnific، مع أمثلة طلبات وقواعد أمان</span></summary><div class="in">
+  <span class="k">الربط</span>
+  <h3 style="margin-bottom:8px">اربطي المساعد الذكي بالمواقع</h3>
+  <p class="body" style="margin-bottom:18px">الموصل (Connector) يعطي Claude أو ChatGPT صلاحية العمل في حسابك على موقع آخر: يصمم في Canva، أو يولّد ويعدّل في Magnific، من داخل المحادثة، بعد أن تسجلي الدخول وتوافقي. تقنيًا تعتمد الموصلات على بروتوكول اسمه <span class="en">MCP</span>.</p>
+  <div class="flowd">
+    <div><b>أنتِ</b><span>تكتبين الطلب والقوانين، وتراجعين النتيجة</span></div><i>←</i>
+    <div class="mid"><b>Claude أو ChatGPT</b><span>يخطط ويكتب البرومت ويستدعي الأداة المناسبة</span></div><i>←</i>
+    <div><b>الموقع عبر الموصل</b><span>Canva · Magnific · ElevenLabs</span></div>
+  </div>
+  <div class="conn">
+    <div><h4>Claude + Canva</h4><ol class="num-list"><li><div>في Claude افتحي <b>Settings › Connectors</b>.</div></li><li><div>ابحثي عن <b>Canva</b> واضغطي <b>Connect</b>.</div></li><li><div>سجلي الدخول إلى Canva ووافقي على الصلاحيات.</div></li><li><div>في محادثة جديدة فعّلي Canva من قائمة الأدوات، واطلبي التصميم.</div></li></ol><p class="cap">موصلات Claude متاحة في الخطط المدفوعة.</p><a class="lnk" href="https://www.canva.com/help/connect-claude-to-canva/" target="_blank" rel="noopener">دليل Canva الرسمي</a></div>
+    <div><h4>Claude + Magnific</h4><ol class="num-list"><li><div>في Claude افتحي <b>Settings › Connectors</b>.</div></li><li><div>اختاري <b>Add custom connector</b>.</div></li><li><div>الاسم <code>Magnific</code>، والرابط <code>https://mcp.magnific.com</code>، ثم <b>Add</b>.</div></li><li><div>سجلي الدخول بحساب Magnific؛ الرصيد يُستهلك من حسابك.</div></li></ol><p class="cap">في قُطنة: وُلِّدت صور الموك أب وعُدّلت في Magnific من داخل محادثة Claude بهذه الطريقة.</p><a class="lnk" href="https://docs.magnific.com/modelcontextprotocol" target="_blank" rel="noopener">توثيق Magnific</a></div>
+    <div><h4>ChatGPT + Canva</h4><ol class="num-list"><li><div>في ChatGPT افتحي <b>Settings</b>، ثم قسم التطبيقات (<span class="en">Apps</span> أو <span class="en">Plugins</span> حسب النسخة).</div></li><li><div>اختاري <b>Canva</b> واتبعي خطوات الربط.</div></li><li><div>اطلبي التصميم في المحادثة، واختاري نسخة لتكملي تعديلها في Canva.</div></li></ol><p class="cap">يعمل مع حساب Canva المجاني، وبعض الميزات مثل قوالب العلامة تحتاج خطة مدفوعة.</p><a class="lnk" href="https://www.canva.com/help/connect-chatgpt-to-canva/" target="_blank" rel="noopener">دليل Canva الرسمي</a></div>
+  </div>
+  <p class="cap" style="margin-top:12px">ElevenLabs يوفّر أيضًا خادم MCP مستضافًا لتوليد الصوت من Claude؛ خطوات الإعداد في <a href="https://elevenlabs.io/docs" target="_blank" rel="noopener">توثيقه الرسمي</a>.</p>
+  <div class="stage even sub">
+    <div class="prompt" style="margin-top:0"><button class="cp">نسخ</button><span class="src">مثال طلب بعد ربط Canva</span><pre class="ar">استخدم Canva: صمّم منشور إنستغرام بنسبة ١:١ لعلامة «قُطنة».
+الألوان: #783B50 للنص، و#F5EEE5 للخلفية.
+النص: «عبوة واحدة، وتعبئات كثيرة».
+القوانين: لا تضف شعارًا من عندك، واترك مساحة فارغة أعلى اليسار للشعار.
+أعطني ثلاث نسخ لأختار منها.</pre></div>
+    <div class="prompt" style="margin-top:0"><button class="cp">نسخ</button><span class="src">مثال طلب بعد ربط Magnific</span><pre class="ar">استخدم Magnific: حوّل الرندر المرفق إلى صورة منتج واقعية بنموذج Nano Banana Pro.
+ثبّت الشكل والزاوية كما في المرجع، ولا تضف شعارًا أو نصوصًا.
+ولّد نسخة واحدة فقط أولًا، وأخبرني بتكلفتها من الرصيد قبل أي نسخة إضافية.</pre></div>
+  </div>
+  <div class="safe">
+    <div><b>الرصيد</b><span>كل توليد يستهلك من حسابك. حدّدي سقفًا في طلبك: «نسخة واحدة أولًا».</span></div>
+    <div><b>الصلاحيات</b><span>فعّلي الموصل في المحادثة التي تحتاجه فقط، وافصليه من الإعدادات عند الانتهاء.</span></div>
+    <div><b>المراجعة</b><span>لا شيء يُنشر أو يُرسل دون أن تريه بنفسك.</span></div>
+    <div><b>الخصوصية</b><span>لا ترفعي ملفات عميل أو بيانات شخصية دون إذن.</span></div>
+  </div>
+</div></details>
+</div>
+</section>
+
+<!-- ===================== التطبيقات ===================== -->
+<section class="ch" id="apps" data-nav="التطبيقات">
+<div class="ch-head">
+  <div><span class="kick">القرطاسية · الهدايا · ستاند العرض</span><h2>التطبيقات والموك أب</h2></div>
+  <p>الهوية خارج العبوة. تحت كل قطعة: ما الذي توضحه عن النظام.</p>
+</div>
+<div class="blk" data-n="c7">
+  <figure class="fig"><img class="zoomable" src="assets/stationery_board.webp" alt="لوحة القرطاسية" style="width:100%;max-height:none;border-radius:10px"><figcaption><b style="color:var(--ink)">لوحة القرطاسية</b> الألوان والخط والباترن والأيقونات مطبقة على البطاقة والمغلف والأوراق في لوحة واحدة.</figcaption></figure>
+  <div class="g3" style="margin-top:28px">
+    <figure class="fig"><img class="zoomable" src="assets/m_bcards.webp" alt="بطاقات العمل" style="border-radius:8px"><figcaption><b style="color:var(--ink)">بطاقة العمل</b> وجه كريمي بالشعار ونافذة زهرة مقصوصة، ووجه توتي للبيانات.</figcaption></figure>
+    <figure class="fig"><img class="zoomable" src="assets/m_envelope.webp" alt="المغلف" style="border-radius:8px"><figcaption><b style="color:var(--ink)">المغلف</b> نسخة توتية بالباترن، ونسخة كريمية هادئة؛ النظام نفسه بدرجتين.</figcaption></figure>
+    <figure class="fig"><img class="zoomable" src="assets/m_thanks.webp" alt="بطاقة الشكر" style="border-radius:8px"><figcaption><b style="color:var(--ink)">بطاقة الشكر</b> طيّات وحواف تكرر شكل الزهرة.</figcaption></figure>
+  </div>
+  <div class="stage even" style="margin-top:28px;align-items:start">
+    <div class="g2">
+      <figure class="fig"><img class="zoomable" src="assets/m_gift_women.webp" alt="صندوق هدية نسائي" style="border-radius:8px"><figcaption><b style="color:var(--ink)">هدية · النسخة الأولى</b> التوتي والوردي، مع بطاقة محتويات ولوحة الألوان.</figcaption></figure>
+      <figure class="fig"><img class="zoomable" src="assets/m_gift_men.webp" alt="صندوق هدية رجالي" style="border-radius:8px"><figcaption><b style="color:var(--ink)">هدية · النسخة الثانية</b> الأزرق الضبابي والأصفر الزبدي من اللوحة نفسها: الهوية تتسع دون أن تتغير.</figcaption></figure>
+    </div>
+    <figure class="fig"><img class="zoomable" src="assets/m_pop.webp" alt="ستاند العرض" style="border-radius:8px"><figcaption><b style="color:var(--ink)">ستاند العرض</b> العبوات المغلقة وأكياس التعبئة على رف واحد، فيرى المشتري النظام كاملًا.</figcaption></figure>
+  </div>
+  <div class="take" style="max-width:820px"><b>خلاصة للتطبيق</b>اختبري الهوية على قطعة بعيدة عن المنتج، مثل هدية أو ستاند. إن بقيت معروفة حتى لو غطّيتِ الشعار، فالنظام ناجح.</div>
+</div>
+</section>
+
+<!-- ===================== المخرجات ===================== -->
+<section class="ch dark" id="outputs" data-nav="المخرجات">
+<div class="ch-head">
+  <div><span class="kick">الإعلان المرئي · الدليل التفاعلي · الحملة</span><h2>المخرجات</h2></div>
+  <p>الإعلان المرئي والدليل التفاعلي مخرجان مكتملان ومستقلان، والحملة الإعلانية ما زالت قيد الإعداد.</p>
+</div>
+
+<div class="blk" data-n="c9">
+  <div class="stage">
+    <figure class="vis fig"><video id="vid" src="assets/qutna_ad.mp4" poster="assets/sc2_1.webp" controls preload="metadata" playsinline style="width:100%;border-radius:8px;background:#000"></video><div class="sb" id="sb"></div><figcaption><span class="bd rec">الفيديو المعتمد</span> اضغطي أي مشهد للانتقال إليه.</figcaption></figure>
+    <div class="txt">
+      <span class="k">الإعلان المرئي</span>
+      <h3>٣٠ ثانية في سبعة مشاهد</h3>
+      <p class="body" style="margin-top:8px">من حقل القطن إلى العبوة، ثم إعادة التعبئة.</p>
+      <div class="dec">
+        <div><b>الفكرة</b><span><b>ChatGPT:</b> تطوير الفكرة، وتقسيم المشاهد، وكتابة التعليق.</span></div>
+        <div><b>المشاهد</b><span><b>Magnific:</b> توليد المشاهد بأسلوب واحد وإضاءة متسقة.</span></div>
+        <div><b>المونتاج</b><span><b>Canva:</b> تجميع المشاهد وتحريكها، والقطع على الحركة، ومزامنة الصوت.</span></div>
+        <div><b>الصوت</b><span><b>ElevenLabs:</b> تعليق صوتي عربي بصوت <span class="en">Sara</span>، مع موسيقى هادئة من ملفات المشروع.</span></div>
+      </div>
+      <div class="take"><b>خلاصة للتطبيق</b>اكتبي التعليق الصوتي أولًا، ثم وزّعي المشاهد على جمله. الإيقاع يأتي من الصوت لا من الصور.</div>
+    </div>
+  </div>
+  <div class="tracks" id="tracks"></div>
+  <p class="cap" style="margin-top:8px">مسار الفيديو من القطع الفعلية بين المشاهد. اضغطي على المسار للانتقال في الفيديو.</p>
+  <details class="more opt">
+    <summary><span class="ot">تفاصيل تعليمية اختيارية</span>برومتات المشاهد <span>المشهد = لقطة + حركة + ضوء · أمثلة تعليمية</span></summary>
+    <div class="in">
+      <ul class="list" style="margin:0 0 18px"><li><b>اللقطة:</b> ماذا يظهر، ومن أي مسافة.</li><li><b>الحركة:</b> حركة الكاميرا أو العنصر، وسرعتها.</li><li><b>الضوء:</b> وقت اليوم، ومصدر الإضاءة.</li><li><b>القيود:</b> بدون نصوص أو شعارات على الشاشة؛ الشعار يُضاف في المونتاج.</li></ul>
+      <p class="cap"><span class="bd edu">أمثلة تعليمية</span> مكتوبة لهذا العرض استنادًا إلى مشاهد الفيديو المعتمد.</p>
+      <div id="scP" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px"></div>
+    </div>
+  </details>
+</div>
+
+<div class="blk" data-n="c10">
+  <div class="stage">
+    <figure class="vis fig"><div class="shot"><img class="zoomable" src="assets/shot_id_page9.webp" alt="الدليل في InDesign مع لوحة Pages"></div><figcaption><span class="bd shot">لقطة حقيقية</span> ملف الدليل في InDesign، ولوحة Pages: ٩ صفحات.</figcaption></figure>
+    <div class="txt">
+      <span class="k">الدليل التفاعلي في InDesign</span>
+      <h3>تسع صفحات، وقائمة واحدة تربطها</h3>
+      <div class="dec">
+        <div><b>النوع</b><span>دليل تفاعلي PDF، مستقل عن الحملة.</span></div>
+        <div><b>المقاس</b><span>١٠٨٠ × ١٣٥٠ بكسل، ٩ صفحات منفردة.</span></div>
+        <div><b>التنقل</b><span>قائمة بثمانية أزرار، وشريط: السابق · الرئيسية · التالي.</span></div>
+        <div><b>الوسائط</b><span>صفحة فيها الإعلان المرئي مدمجًا.</span></div>
+      </div>
+      <ol class="num-list" style="margin-top:16px;font-size:.93em">
+        <li><div><b>المستند:</b> File › New › Document بنية <span class="en">Web</span>.</div></li>
+        <li><div><b>الأزرار:</b> Object › Interactive › Convert to Button، وحالات <span class="en">Normal · Rollover · Click</span>.</div></li>
+        <li><div><b>التنقل:</b> Buttons and Forms › <span class="en">Go To Page</span> للقائمة، و<span class="en">Next/Previous Page</span> للشريط.</div></li>
+        <li><div><b>التصدير:</b> File › Export › <span class="en">Adobe PDF (Interactive)</span>، ثم الاختبار في Acrobat.</div></li>
+      </ol>
+      
+    </div>
+  </div>
+
+<details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>محاكاة: بناء الدليل التفاعلي في InDesign <span>محاكاة تعليمية تُشغَّل خطوة بخطوة</span></summary><div class="in"><div class="v3 simblk" data-sim3="10"><div class="simhd">محاكاة: بناء الدليل التفاعلي في InDesign</div><div class="lay3"><div class="txt3">
+  <span class="tag smx">محاكاة · أبعاد الملف الأصلي</span><div class="kick">من المستند إلى PDF تفاعلي</div>
+  <div class="stitle" id="ids-t"></div>
+  <div class="card4" id="ids-card"></div>
+  <div class="slist" id="ids-list"></div>
+</div><div class="vis3"><div class="sim" id="ids"><div class="sim-bar"><span class="app">Id</span><span data-m="File">File</span><span data-m="Edit">Edit</span><span data-m="Object">Object</span><span data-m="Window">Window</span></div><div class="sim-body"><div class="sim-tools"><b data-t="V">V</b><b data-t="F">⊠<i>F</i></b></div><div class="sim-stage" id="ids-stage"></div><div class="sim-panel"><h5>Pages</h5><div id="idPages"></div><h5 style="margin-top:10px">Buttons and Forms</h5><div id="idBF" style="font-size:12px;color:#bbb;line-height:1.7">—</div></div></div><div class="sim-ctrl"></div></div></div></div></div></div></details>
+  <div class="pages9" id="pages9"></div>
+  <details class="more opt">
+    <summary><span class="ot">تفاصيل تعليمية اختيارية</span>جرّبي أزرار الدليل <span>صفحات الدليل الأصلية مع أزرار تحاكي الأزرار المصدّرة وحالاتها</span></summary>
+    <div class="in">
+      <div id="idv">
+        <div id="idPage"><img id="idImg" src="assets/ind_1.webp" alt="صفحة من الدليل التفاعلي"></div>
+        <div>
+          <p class="body" id="idPn"></p>
+          <div id="bfPanel"><h4>Buttons and Forms</h4><div class="row"><span>Name</span><b id="bfName">Next</b></div><div class="row"><span>Event</span><b>On Release or Tap</b></div><div class="row"><span>Action</span><b id="bfAct">Go To Next Page</b></div><div class="st"><button data-st="normal" aria-pressed="true">Normal</button><button data-st="rollover" aria-pressed="false">Rollover</button><button data-st="click" aria-pressed="false">Click</button></div></div>
+          <label class="cap" style="margin-top:12px;display:flex;gap:8px;align-items:center"><input type="checkbox" id="idShowBtn" style="accent-color:var(--berry)"> إظهار حدود الأزرار</label>
+          <figure class="fig" style="margin-top:14px"><div class="shot"><img class="zoomable" src="assets/shot_id_page1.webp" alt="الصفحة الرئيسية في InDesign"></div><figcaption><span class="bd shot">لقطة حقيقية</span> الصفحة الرئيسية وأزرار القائمة في InDesign.</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </details>
+</div>
+<div class="blk camp-mini" data-n="c8">
+  <div class="cm-head">
+    <div><span class="k">الحملة الإعلانية</span><h3>الحملة الإعلانية <span class="bd wip">قيد التطوير</span></h3></div>
+    <p>إعداد الحملة مستمر، ويُحدَّث هذا الجزء بعد انتهاء التصاميم واعتمادها. لا يُعرض هنا أي تصور سابق بوصفه تصميمًا نهائيًا، ولا تدخل الحملة في معرض الأعمال المكتملة.</p>
+  </div>
+  <ul class="cm-st">
+    <li><b>البوستر الإعلاني</b><span class="out-en">Poster · مطبوع</span><span class="st st-now">قيد التنفيذ</span></li>
+    <li><b>منشورات السوشال ميديا</b><span class="out-en">Social posts · ١:١ و٤:٥</span><span class="st st-no">لم تبدأ</span></li>
+    <li><b>الستوري</b><span class="out-en">Story · ٩:١٦</span><span class="st st-no">لم تبدأ</span></li>
+  </ul>
+  <details class="more opt"><summary><span class="ot">تفاصيل تعليمية اختيارية</span>مسار العمل الجاري <span>الخطوات الأربع، ولقطتان حقيقيتان من مرحلة العمل</span></summary><div class="in"><div class="camp-flow">
+    <div>
+      <h4>مسار العمل</h4>
+      <ol class="flow">
+        <li><b>الفكرة</b><span>فكرة إعلانية وتصور بصري مع ChatGPT.</span></li>
+        <li><b>العناصر</b><span>توليد كل عنصر منفصلًا.</span></li>
+        <li><b>الدمج</b><span>في Photoshop، مع العبوة والشعار الأصليين.</span></li>
+        <li><b>الاعتماد</b><span>ثم التكييف للمنشورات والستوري.</span></li>
+      </ol>
+    </div>
+    <div class="camp-shots">
+      <figure class="fig"><div class="shot"><img class="zoomable" src="assets/shot_chatgpt.webp" alt="ChatGPT أثناء توليد عناصر منفصلة للحملة"></div><figcaption><span class="bd shot">لقطة حقيقية</span> ChatGPT: توليد العناصر</figcaption></figure>
+      <figure class="fig"><div class="shot"><img class="zoomable" src="assets/shot_ps_wip.webp" alt="ملف العمل في Photoshop والتصميم مموّه"></div><figcaption><span class="bd shot">لقطة حقيقية</span> Photoshop: الدمج · التصميم مموّه لأنه غير معتمد</figcaption></figure>
+    </div>
+  </div></div></details>
+</div>
+</section>
+
+<!-- ===================== الختام ===================== -->
+<section class="ch tone-ivory" id="end">
+<div class="blk" data-n="c11">
+  <div class="ch-head">
+    <div><span class="kick">الختام</span><h2>الأعمال المكتملة</h2></div>
+    <div class="filters" id="filters" style="margin:0"></div>
+  </div>
+  <div id="gal"></div>
+</div>
+<div class="blk" data-n="c11w">
+  <span class="k">ما زال قيد العمل</span>
+  <h3 style="margin-bottom:16px">خارج المعرض حتى الاعتماد</h3>
+  <div class="wiprow">
+    <div class="wipc"><div class="im">يُضاف بعد الاعتماد</div><b>البوستر الإعلاني</b><span class="bd wip" style="justify-self:start">قيد التنفيذ</span></div>
+    <div class="wipc"><div class="im">لم تبدأ</div><b>منشورات السوشال والستوري</b><span class="bd" style="justify-self:start;background:var(--paper2);color:var(--mute)">لم تبدأ</span></div>
+  </div>
+</div>
+<div class="blk" data-n="c11a">
+  <span class="k">ملفات تدريبية</span>
+  <h3 style="margin-bottom:16px">للتطبيق بعد المحاضرة</h3>
+  <div class="dls" id="dls"></div>
+  <p class="cap" style="margin-top:14px">إذا لم يبدأ التحميل، يُفتح الملف في تبويب جديد فاحفظيه من هناك. الداي لاين مثال تعليمي للأبعاد والتجميع، وليس ملف إنتاج نهائيًا.</p>
+</div>
+</section>
+</main>
+<footer class="end"><span>قُطنة · من الفكرة إلى المنتج</span><span>دراسة حالة تعليمية · الأمثلة العامة موسومة «شرح عام» أو «مثال تعليمي»</span></footer>
+
+<div id="lb" role="dialog" aria-label="عرض مكبر"><button class="x" aria-label="إغلاق">✕</button><button class="pv" aria-label="السابق">→</button><button class="nx" aria-label="التالي">←</button><div id="lbIn" style="display:contents"></div><p></p></div>
+<script src="data.js"></script>
+<script src="guide.js"></script>
+<script src="notes.js"></script>
+<script src="fold.js"></script>
+<script src="app.js"></script>
+<script src="data3.js"></script>
+<script src="simengine.js"></script>
+<script src="sims.js"></script>
+</body>
+</html>
